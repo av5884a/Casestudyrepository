@@ -1,0 +1,83 @@
+name: Create Release
+
+# Triggered by pushing a version tag — NOT by a change to TEMPLATE_VERSION.
+#
+# Why: the previous design fired on TEMPLATE_VERSION changes and then skipped if
+# the tag already existed. Because releases are pushed as `git push main --tags`,
+# the tag always arrived with the commit, so the workflow stood down every time.
+# It silently no-opped for six consecutive releases before anyone noticed.
+#
+# Triggering on the tag means publishing a version and publishing its release are
+# the same action — neither can be forgotten without the other. Tags stay authored
+# locally (this workflow never creates one), so there is a single authority for
+# tags and `scripts/release-preflight.sh` check 10 remains meaningful.
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  create-release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Derive version from tag
+        id: version
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "Releasing v$VERSION"
+
+      - name: Extract release notes from CHANGELOG
+        id: notes
+        run: |
+          VERSION="${{ steps.version.outputs.version }}"
+
+          # Fail loudly rather than shipping boilerplate. A release with no notes
+          # looks fine and tells a reader nothing; a red X is visible and fixable.
+          # scripts/release-preflight.sh check 4 blocks this earlier — this is the backstop.
+          if ! grep -q "^## \[$VERSION\]" CHANGELOG.md; then
+            echo "::error::No '## [$VERSION]' section in CHANGELOG.md. Add release notes, then re-run this workflow or create the release manually with scripts/release-notes.sh."
+            exit 1
+          fi
+
+          awk -v v="$VERSION" '
+            $0 ~ "^## \\[" v "\\]" { inside=1; next }
+            inside && /^## \[/     { exit }
+            inside                 { print }
+          ' CHANGELOG.md | sed -e '/./,$!d' > /tmp/notes.md
+
+          if [ ! -s /tmp/notes.md ]; then
+            echo "::error::CHANGELOG section for $VERSION is empty."
+            exit 1
+          fi
+
+          echo "Extracted $(wc -l < /tmp/notes.md) lines of release notes"
+
+      - name: Append usage footer
+        run: |
+          {
+            printf '\n---\n\n'
+            printf '## How to Use This Release\n\n'
+            printf '**New projects** — click "Use this template" to create a case study repository.\n\n'
+            printf '**Existing projects** — review the changes above and incorporate what you need.\n'
+            printf 'Update your `TEMPLATE_VERSION` to track which version you are based on.\n\n'
+            printf 'See [CHANGELOG.md](CHANGELOG.md) for the full history.\n'
+          } >> /tmp/notes.md
+
+      - name: Create Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.ref_name }}
+          name: ${{ github.ref_name }}
+          body_path: /tmp/notes.md
+          draft: false
+          prerelease: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
