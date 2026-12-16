@@ -32,6 +32,13 @@ Captured by Claude (AI) on 2026-12-15 using a web fetch tool that returned an AI
 - Q4 Small Ag & Turf: net sales $2.703 billion (up 10%); operating profit $233 million.
 - Q4 Construction & Forestry: net sales $3.793 billion (up 12%); operating profit $339 million (down 3%).
 - Q4 Financial Services net income: $231 million (down 21%).
+
+### Full-year segment net sales (added 2026-12-15 after the author flagged them)
+Captured from the release's reconciliation table ("Years Ended November 1, 2026 and November 2, 2025") via web fetch of two copies (Finviz and Earnings Whispers), which agree. $ millions, FY2026 vs FY2025, % change:
+- "Production & Precision Ag net sales | $ 15,682 | $ 17,311 | -9"
+- "Small Ag & Turf net sales | 11,739 | 10,224 | +15"
+- "Construction & Forestry net sales | 13,871 | 11,382 | +22"
+- Check: 15,682 + 11,739 + 13,871 = 41,292, which equals full-year equipment net sales. Unrounded changes: PPA −9.4%, SAT +14.8%, C&F +21.9%.
 - FY2026 operating cash flow $5.978 billion (vs. $7.46 billion FY2025, per Zacks); share repurchases $796 million; dividends $1.753 billion; acquired construction-technology company Tenna for $439 million net of cash (per Benzinga).
 - FY2027 outlook: net income $4.50–5.25 billion, including an estimated one-time non-cash pension settlement charge of $0.25–0.40 billion; Production & Precision Ag net sales up 5–15%; U.S. & Canada large ag industry up 5–15%.
 

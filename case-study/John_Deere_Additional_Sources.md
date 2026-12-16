@@ -223,6 +223,7 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 | D3 | Production & Precision Ag Q4 net sales | $4.018B, down 15% | Q4 fiscal 2026 | S01 | Company | Q4 operating profit $406M, down 33%; margin 10.1% |
 | D4 | Construction & Forestry Q4 net sales | $3.793B, up 12% | Q4 fiscal 2026 | S01 | Company | Diversification offsetting large ag |
 | D5 | Small Ag & Turf Q4 net sales | $2.703B, up 10% | Q4 fiscal 2026 | S01 | Company | |
+| D5a | Full-year segment net sales | PPA $15.682B (−9%); Small Ag & Turf $11.739B (+15%); Construction & Forestry $13.871B (+22%) | Fiscal 2026 vs. 2025 | S01 | Company | Sum equals $41.292B equipment net sales. Revenue growth came from outside large agriculture. PPA's actual $15.7B came in below the $16.2B consensus S&P reported in March (S20) |
 | D6 | Fiscal 2027 net income outlook | $4.50–5.25B | Issued 2026-11-25 | S01 | Company | Includes a $0.25–0.40B one-time pension charge |
 | D7 | Tenna acquisition | $439M, net of cash | Fiscal 2026 | S01 (via Benzinga) | Company / press | Construction-technology company |
 | D8 | Production & Precision Ag sales decline | −17% | Fiscal 2025 | S20 | Independent | Consensus expected a further −6% to $16.2B in 2026 |
