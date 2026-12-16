@@ -13,9 +13,9 @@ Central registry of all source materials for the case study, with quality tier c
 | Tier | Count | Description |
 |------|-------|-------------|
 | T1 — Primary | 0 | Full-text source in `sources/` folder |
-| T2 — Partial | 32 | Partial text, search-derived, or paywalled |
+| T2 — Partial | 34 | Partial text, search-derived, or paywalled |
 | T3 — Referenced | 1 | Cited but not in repo; unverified |
-| **Total** | **33** | |
+| **Total** | **35** | |
 
 > **Honest note on tiers (2026-12-15):** every source was captured through AI web search or an AI fetch tool, which returns extracts rather than full documents. That is why nothing is T1. Verbatim excerpts are marked as such in each file; AI-written summaries are marked "paraphrase only." Before submission, the author should open the live URL for any quote or number the Main Case relies on.
 
@@ -95,6 +95,8 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | S28 | iFixit on the MOU | T2 | 2023-01-10 | iFixit | — | INTERESTED (advocate) | Repair software and payloads only dealers have |
 | S29 | National Ag Law Center on class-action settlement | T2 | 2026-04-23 | NALC | — | INDEPENDENT (academic) | Service ADVISOR; repair resources via license or subscription |
 | S30 | Zacks via Nasdaq on FTC settlement | T2 | 2026-07 | Zacks / Nasdaq | — | INDEPENDENT (equity research) | Deere to keep investing in repair tools and services |
+| S34 | Class-action approval status | T2 | 2026-08-18 | DTN; Paul Weiss; Top Class Actions | Todd Neeley et al. | INDEPENDENT / professional | Preliminary approval May 18, 2026; final hearing Jan. 19, 2027 |
+| S35 | FTC stipulated order status | T2 | 2026-07-08 | FTC; order text; Axinn | — | INTERESTED (plaintiffs) / law firm | Force of law only when judge signs; Deere complying pending entry |
 | S15 | Kovar on the downturn | T2 | 2026-02-13 | Drovers | Tyne Morgan | INDEPENDENT (Deere exec subject) | "it's tough out there"; lowering barriers to tech |
 | S23 | Profile: "John May and the tractor that learned to see" | T2 | 2026-08-20 | YesPress | — | UNKNOWN (outlet not established) | Joined Deere 1997 after KPMG; Blue River $305M (2017); May's 2017 ML quote; CES 2023 keynote — confirm before use |
 
