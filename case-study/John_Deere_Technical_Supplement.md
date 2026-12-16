@@ -11,7 +11,7 @@ This supplement explains the business and technology background a reader needs f
 
 ### 1. Deere at a Glance
 
-Deere & Company reports four segments. Three sell equipment; the fourth, John Deere Financial, finances that equipment (S26).
+Deere & Company reports four segments. Three sell equipment; the fourth, Financial Services, finances that equipment (S26).
 
 | Segment | What it sells (Deere 10-K) | Fiscal 2026 net sales | Change vs. 2025 |
 |---|---|---|---|
@@ -71,7 +71,7 @@ Deere tracks digital adoption with two measures, both defined in its Investor Da
 
 *Sources: S36 (2024), S03 (2025), S04 (2026 target), S02 (2030 target). The highly engaged share is calculated: 125 ÷ 455 and 147 ÷ 500.*
 
-On these figures, the highly engaged share rose about 1.9 points in a year (27.5% to 29.4%). At that pace, reaching 50% would take roughly a decade ((50 − 29.4) ÷ 1.9 ≈ 10.7 years). This is a simple extrapolation for discussion, not a forecast.
+On these figures, the highly engaged share rose about 1.9 points in a year (27.5% to 29.4%). At that pace, reaching 50% would take roughly a decade ((50 − 29.4) ÷ 1.9 ≈ 10.8 years). This is a simple extrapolation for discussion, not a forecast.
 
 ### 5. How Deere Makes Money from Technology
 

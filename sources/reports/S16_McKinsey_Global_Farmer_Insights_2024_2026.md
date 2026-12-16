@@ -27,3 +27,6 @@ Captured by Claude (AI) through web search on 2026-12-15. Text under "Verbatim e
 - AgTechNavigator summary of 2024 report: "It found just a three-percentage-point increase since 2022 in the number of farmers using or willing to adopt at least one new digital technology to improve operations. North American farmers lead adoption of technology, while Latin America experienced the fastest growth."
 - AgTechNavigator: "Cautious farmers are more concerned with ROI and less willing to experiment with new products and technologies, according to a new global report from McKinsey."
 
+
+## Note (2026-12-15, after re-verification)
+The "4,400 farmers" figure in the 2024 heading above was written by the capture tool, not copied from a verbatim excerpt. The re-verifier confirmed it on the live 2024 page ("about 4,400 farmers"). The 74% / 46% / 53% figures come from McKinsey's European article (January 2025), which reports results of the 2024 survey.

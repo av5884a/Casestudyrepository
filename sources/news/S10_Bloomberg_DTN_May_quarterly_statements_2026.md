@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Publisher / outlet | DTN/Progressive Farmer (2026-02-24); Bloomberg via Farm Futures/Barchart (2026-05-21); Bloomberg via Farm Progress (2026-02-19; first recorded as 2026-08 in error) |
-| Date published | 2026-02-24; 2026-05-21; 2026-08 |
+| Date published | 2026-02-19 (Farm Progress/Bloomberg); 2026-02-24 (DTN); 2026-05-21 (Farm Futures/Bloomberg) |
 | URL | https://www.dtnpf.com/agriculture/web/AG/equipment/article/2026/02/24/deere-expects-2026-better-cnh-says ; https://farmfutures.pl.barchart.com/mobile/news/story/2066273 ; https://www.farmprogress.com/farm-business/deere-jumps-as-tractor-maker-sees-upturn-in-farm-economy |
 | Accessed | 2026-12-15 |
 | Tier | T2 (partial) |
