@@ -48,3 +48,15 @@ Running record of how AI tools were used on this case study: what was asked, wha
 - **Claude's self-check:** a script matched each of the 33 block quotations against the source files; all 33 were found word for word. Limitation: Claude wrote both the document and the check, and the check did not cover short quotes inside sentences. An independent check is still to come.
 - **AI found a mismatch worth keeping.** Deere's 2022 target was 50% "highly engaged" acres by 2026. The 2025 report shows 147M of ~500M (about 29%), and the 2030 goal restates "50% highly engaged" for 2030. Claude shows the arithmetic and notes that Deere did not itself describe this as a missed target.
 - **Items flagged for me to confirm:** the 10% services-revenue postponement (truncated, unattributed source), Blue River's $305M price and May's 2017 quote (outlet unknown), and the R&D column reading.
+
+## Session 1 (continued) — Main Case
+
+- **Review approach.** Claude offered to write section by section with a pause after each, or to draft the whole document first. I chose to have Claude draft the full Main Case in one pass; I then reviewed and revised it section by section.
+- **Main Case drafted by Claude** (`case-study/John_Deere_Main_Case.md`, about 2,630 words of narrative plus six discussion questions). Structure: earnings-day opening (my choice A), protagonist, Smart Industrial strategy, technology results, the scoreboard, the downturn, right to repair, the open decision.
+- **Errors Claude caught in its own first draft before I saw it:**
+  - It wrote that the fiscal 2027 outlook midpoint "sits below fiscal 2026." The arithmetic says otherwise: the midpoint is about $4.88B against $4.86B, roughly flat. Corrected. This read perfectly and was wrong.
+  - It described May's earlier career ("leading agricultural solutions and IT functions") and Blue River's role from general knowledge, not from the sources. Replaced with the roles in the sourced biography (S18).
+  - It described the CES 2025 autonomy kits with machine types that are not in the captured source. Replaced with the source's wording (S11).
+- **Quote check (self-check, same author).** A script extracted every quoted span from the Main Case (33 spans, 36 segments) and matched them against the source files. All were found; one ("nearly 500M") differs only in capitalization. Limitation: Claude wrote both the document and the check.
+- **Verification debt.** Seven items logged in `verification-debt.yaml` (Blue River, May's 1997 start, R&D column, services postponement, a general description of PPA, the Drovers date, the derived outlook midpoint).
+- **Judgment left to me:** whether to keep the unattributed analyst claim about the services-revenue goal (currently stated as unverified), and whether the case is fair to Deere on right to repair.

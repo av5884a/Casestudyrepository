@@ -223,6 +223,8 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 | D25 | Digital agronomy adoption, global | 24% | 2026 survey | S16 | Interested | 61% in Australia/New Zealand |
 | D26 | Global agricultural equipment market size | ~$133B to ~$184B | 2026 | S17 | Interested (report vendors) | Scopes differ; show as a range |
 | D27 | Valuation | ~28.5× guided 2026 EPS | 2025–26 | S22 | Unknown | Unattributed summary |
+| D28 | Parts price reductions | Almost 190,000 parts | 12 months to Mar 2026 | S09 | Edited interview | Kovar's statement |
+| D29 | Employees | More than 75,000 in 30-plus countries | 2026 | S18 | Company | Official biography of John May |
 
 **Derived figure, shown with its work (D15/D16).** Deere's 2025 Business Impact Report shows 147 million highly engaged acres out of "nearly 500M" engaged acres. 147 ÷ 500 ≈ 29%. The fiscal 2022 Annual Report set a 2026 target of "500 million engaged acres with 50% highly engaged." On these figures, Deere met the engaged-acres target but was about 21 percentage points short on highly engaged acres a year before the deadline. Deere's 2025 Investor Day restated the goal as "600 million engaged acres with 50% highly engaged" by 2030. That moves the deadline for the 50% share from 2026 to 2030; Deere did not describe it that way in the captured material.
 

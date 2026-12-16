@@ -13,5 +13,40 @@
 #     source_needed: "Q4 earnings report or 10-K filing"
 #     status: unverified
 #     date_added: "2026-02-23"
-last_updated: "2026-02-23"
-items: []
+last_updated: "2026-12-15"
+items:
+  - claim: "Deere agreed to acquire Blue River Technology in 2017 (price reported as $305M in S23, not used in Main Case)"
+    document: "Main Case §3; Additional Sources timeline"
+    source_needed: "Deere 2017 press release or SEC filing"
+    status: unverified
+    date_added: "2026-12-15"
+  - claim: "May joined Deere in 1997 after working as a management consultant at KPMG Peat Marwick"
+    document: "Main Case §2"
+    source_needed: "Deere biography or proxy statement (S23 outlet unknown)"
+    status: unverified
+    date_added: "2026-12-15"
+  - claim: "Q1 FY2026 R&D expense $554M vs $526M"
+    document: "Main Case §3; Additional Sources D12"
+    source_needed: "Confirm column reading in Q1 FY2026 10-Q (S05)"
+    status: unverified
+    date_added: "2026-12-15"
+  - claim: "Deere's 10% services-revenue goal was pushed back"
+    document: "Main Case §5 (stated as unverified); Additional Sources Theme F"
+    source_needed: "Named analyst report or Deere statement (S22 truncated, unattributed)"
+    status: flagged
+    date_added: "2026-12-15"
+  - claim: "PPA makes combines, planters, sprayers and high-horsepower tractors (general description, written from AI general knowledge)"
+    document: "Main Case §1"
+    source_needed: "Deere 10-K segment description"
+    status: unverified
+    date_added: "2026-12-15"
+  - claim: "Kovar date and wording in Drovers interview (S15)"
+    document: "Main Case §6; Additional Sources Themes B-C"
+    source_needed: "Confirm publication date on live Drovers page"
+    status: unverified
+    date_added: "2026-12-15"
+  - claim: "FY2027 outlook midpoint ~$4.88B roughly flat with FY2026 $4.86B (derived arithmetic)"
+    document: "Main Case §1"
+    source_needed: "Derived from S01; author to confirm arithmetic"
+    status: unverified
+    date_added: "2026-12-15"
