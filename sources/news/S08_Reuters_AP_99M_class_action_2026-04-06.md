@@ -25,3 +25,8 @@ Captured by Claude (AI) through web search on 2026-12-15. Text under "Verbatim e
 - Fast Company/AP: "Deere has continued to deny any wrongdoing, and maintained it's dedicated to supporting customers' ability and access needed to repair their equipment."
 - Western Producer/Reuters: "In the settlement, Deere also agreed to make available to farmers for 10 years 'the digital tools required for the maintenance, diagnosis, and repair' of large agricultural equipment, including tractors, combines, and sugarcane harvesters"
 
+
+### Related verbatim excerpt — Farm Policy News, University of Illinois (2026-04), quoting Bloomberg Law (June 2025)
+URL: https://farmpolicynews.illinois.edu/2026/04/deere-settles-class-action-right-to-repair-lawsuit/
+- "The latest action on that case occurred in June 2025, when Bloomberg Law's Benjamin Hernandez reported that 'a federal judge denied tractor giant Deere & Co.'s attempt to get an early win in a government lawsuit alleging the company has a tractor-repair monopoly.'"
+- Farmers Advance (via AOL): "fertilizer spreader in the shop for 28 days before it was fixed." (fragment of a farmer's account; context truncated — do not use without the full sentence)

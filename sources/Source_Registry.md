@@ -13,9 +13,9 @@ Central registry of all source materials for the case study, with quality tier c
 | Tier | Count | Description |
 |------|-------|-------------|
 | T1 — Primary | 0 | Full-text source in `sources/` folder |
-| T2 — Partial | 18 | Partial text, search-derived, or paywalled |
+| T2 — Partial | 22 | Partial text, search-derived, or paywalled |
 | T3 — Referenced | 1 | Cited but not in repo; unverified |
-| **Total** | **19** | |
+| **Total** | **23** | |
 
 > **Honest note on tiers (2026-12-15):** every source was captured through AI web search or an AI fetch tool, which returns extracts rather than full documents. That is why nothing is T1. Verbatim excerpts are marked as such in each file; AI-written summaries are marked "paraphrase only." Before submission, the author should open the live URL for any quote or number the Main Case relies on.
 
@@ -86,6 +86,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | S13 | JD generative AI assistant | T2 | 2026-09 | InformationWeek | Staff | INDEPENDENT | Farmer Kelly Garrett quote; Hindman on AI |
 | S14 | Matt Percy interview | T2 | 2026-12-01 | AgNavigator | Ryan Daily | INDEPENDENT (Deere exec subject) | Precision upgrades; CES 2026 automation; ex-Microsoft |
 | S15 | Kovar on the downturn | T2 | date TBC | Drovers | — | INDEPENDENT (Deere exec subject) | "it's tough out there"; lowering barriers to tech |
+| S23 | Profile: "John May and the tractor that learned to see" | T2 | 2026-08-20 | YesPress | — | UNKNOWN (outlet not established) | Joined Deere 1997 after KPMG; Blue River $305M (2017); May's 2017 ML quote; CES 2023 keynote — confirm before use |
 
 ---
 
@@ -95,6 +96,9 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 |---|--------|------|------|-----------|--------------|------------|----------|
 | S16 | McKinsey Global Farmer Insights 2024 & 2026 | T2 | 2024-10; 2026-09 | McKinsey | INTERESTED (consultancy's own survey) | reports/S16_McKinsey_Global_Farmer_Insights_2024_2026.md | 5,500 farmers; more selective spending; 24% global digital agronomy; US 74% use ≥1 tech (2024) |
 | S17 | Ag equipment market size | T2 | 2026 | Grand View; MarketsandMarkets | INTERESTED (report vendors) | reports/S17_Ag_equipment_market_size_estimates.md | $133B–$184B (2026) depending on scope; major OEMs; CNH/AGCO strategies |
+| S20 | S&P Global — Deere 2026 rebound outlook | T2 | 2026-03 | S&P Global MI (Visible Alpha) | INDEPENDENT | reports/S20_SP_Global_Deere_2026_rebound_2026-03.md | PPA sales −17% in 2025, consensus −6% in 2026 to $16.2B; group revenue +4% to $47.6B |
+| S21 | Morningstar — Deere earnings (FY25 Q3) | T2 | 2025 | Morningstar | INDEPENDENT | reports/S21_Morningstar_Deere_earnings_2025.md | "wide-moat"; NA large ag weakest; FV $550 |
+| S22 | Investing.com — Deere SWOT (analyst summary) | T2 | 2025–26 | Investing.com | UNKNOWN (unattributed summary) | reports/S22_Investing_com_Deere_SWOT_analyst_summary.md | 10% services revenue goal postponed (truncated); 2/3 growth from equipment; ~28.5x P/E |
 
 ---
 

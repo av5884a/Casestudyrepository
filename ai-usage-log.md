@@ -38,3 +38,13 @@ Running record of how AI tools were used on this case study: what was asked, wha
 ### Closing entry
 **Completed:** case configured; 19 sources saved and registered; readiness assessed (see `PROJECT_CONTEXT.md`).
 **Next:** choose the Main Case opening scene; write Additional Sources, then Main Case, then Technical Supplement.
+
+## Session 1 (continued) — Additional Sources
+
+- **Required reading.** My professor sent "Reading a Case Critically" (READING_A_CASE.md). Its main points (count voices, don't quote edited interviews as exact speech, and don't let the author verify their own work) shaped how sources were labeled and how verification will be done.
+- **Opening scene chosen by me.** Claude offered three opening scenes: (A) the fiscal 2026 earnings day, Nov. 25, 2026; (B) the FTC right-to-repair settlement, July 8, 2026; (C) Investor Day, December 2025. I chose **A**.
+- **Filling the analyst gap.** Claude noted the case lacked analyst perspectives, which the assignment requires. It added S20 (S&P Global / Visible Alpha), S21 (Morningstar) and S22 (Investing.com analyst summary), plus S23 (a profile of John May from an outlet whose ownership could not be established, marked UNKNOWN).
+- **Additional Sources drafted by Claude** (`case-study/John_Deere_Additional_Sources.md`, 4,107 words): bibliography of 23 sources, 33 quotations grouped by theme, 27 data points and a timeline.
+- **Claude's self-check:** a script matched each of the 33 block quotations against the source files; all 33 were found word for word. Limitation: Claude wrote both the document and the check, and the check did not cover short quotes inside sentences. An independent check is still to come.
+- **AI found a mismatch worth keeping.** Deere's 2022 target was 50% "highly engaged" acres by 2026. The 2025 report shows 147M of ~500M (about 29%), and the 2030 goal restates "50% highly engaged" for 2030. Claude shows the arithmetic and notes that Deere did not itself describe this as a missed target.
+- **Items flagged for me to confirm:** the 10% services-revenue postponement (truncated, unattributed source), Blue River's $305M price and May's 2017 quote (outlet unknown), and the R&D column reading.
