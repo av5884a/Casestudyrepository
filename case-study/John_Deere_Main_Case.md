@@ -9,7 +9,7 @@ Prepared by Anastasia Vepkhvadze with AI assistance (see methodology note)
 
 ### 1. Earnings Morning, November 25, 2026
 
-On the morning of November 25, 2026, Deere & Company reported the results of a hard year. Net income for fiscal 2026 came to $4.86 billion, down 3% from $5.03 billion the year before. Total net sales and revenues rose 4% to $47.7 billion, but that growth was not a sign of a broad agricultural recovery. For the full year, Construction & Forestry sales rose 22% and Small Agriculture & Turf sales rose 15%. Sales in Production & Precision Agriculture (PPA), Deere's largest business, fell 9%, from $17.3 billion to $15.7 billion (S01). PPA makes the large farm equipment: four-wheel-drive, track and row crop tractors; harvesters; cotton and sugarcane equipment; and tillage, seeding, application and crop care equipment (S26). Its fourth quarter was worse. PPA sales fell 15% to $4.02 billion, and operating profit fell 33% to $406 million.
+On November 25, 2026, Deere & Company reported the results of a hard year. Net income for fiscal 2026 came to $4.86 billion, down 3% from $5.03 billion the year before. Total net sales and revenues rose 4% to $47.7 billion, but that growth was not a sign of a broad agricultural recovery. For the full year, Construction & Forestry sales rose 22% and Small Agriculture & Turf sales rose 15%. Sales in Production & Precision Agriculture (PPA), Deere's largest business, fell 9%, from $17.3 billion to $15.7 billion (S01). PPA makes the large farm equipment: four-wheel-drive, track and row crop tractors; harvesters; cotton and sugarcane equipment; and tillage, seeding, application and crop care equipment (S26). Its fourth quarter was worse. PPA sales fell 15% to $4.02 billion, and operating profit fell 33% to $406 million.
 
 This was not a one-year dip. Deanna Kovar, president of Deere's Worldwide Agriculture & Turf Division, had told DTN/Progressive Farmer in March that 2026 would be the third year in a row of double-digit sales declines in the company's production and precision agriculture business. She also said the company expected about $1.2 billion of tariff expense in 2026, roughly three times the 2025 figure. (DTN describes that interview as edited for clarity and context, so her statements are paraphrased here.)
 
@@ -33,7 +33,7 @@ His background matters to the decision. May is not an outsider brought in to dig
 
 ### 3. The Strategy: Smart Industrial
 
-Deere launched its Smart Industrial strategy in 2020. The company describes it as having "transformed the business into a technology-driven leader focused on intelligent, connected machines and solutions for agriculture, construction, and forestry" (S02, Quartr summary of the 2025 Investor Day).
+Deere launched its Smart Industrial strategy in 2020. "This wasn't simply a matter of repositioning or tweaking a business model," May told investors in December 2025 (S32).
 
 The strategy did not start from nothing. In September 2017 Deere acquired Blue River Technology, a Sunnyvale, California start-up, for about $284 million net of cash, plus $21 million placed in escrow. Its 10-K described Blue River's computer vision and machine learning technology as designed "to optimize the use of farm inputs" and added: "Machine learning technologies could eventually be applied to a wide range of the company's products" (S24). Blue River still operates as a Deere subsidiary and appears again in Deere's autonomy work (S11). The bet rests on a simple idea. A tractor or sprayer that carries cameras, GPS receivers, a display and a cellular modem can collect data about every pass it makes across a field. That data flows into John Deere Operations Center, Deere's cloud platform. There it can help a farmer decide where to plant, how much fertilizer to use and which weeds to spray. Each feature that saves the farmer money is something Deere can charge for, and charge for again the next season.
 
@@ -49,7 +49,7 @@ At its December 2025 Investor Day, Deere refined those ambitions to 2030 (S02):
 
 Chief Technology Officer Jahmy Hindman explained to investors how Deere counts its digital users: "they can walk through the digital door for us in a multitude of ways," he said, naming Operations Center, MyFinancials, Equipment Mobile and Shop.Deere.com (S02, as reported by Digital Commerce 360).
 
-To keep investing, Deere kept spending on research and development during the slump. In February 2026, May said: "Our sustained investment in research and development throughout the cycle is yielding measurable results as we move toward launching a wide range of innovative products and solutions across all business segments" (S10). Deere's first-quarter filing showed R&D expense of $554 million, up from $526 million a year earlier (S05).
+At Investor Day, May said Deere had "built a framework that enables us to innovate and invest at higher levels, regardless of where we are in the cycle" (S32). In February 2026 he said: "Our sustained investment in research and development throughout the cycle is yielding measurable results as we move toward launching a wide range of innovative products and solutions across all business segments" (S10). Deere's first-quarter filing showed R&D expense of $554 million, up from $526 million a year earlier (S05).
 
 ---
 

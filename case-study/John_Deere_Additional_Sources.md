@@ -11,7 +11,7 @@ Prepared by Anastasia Vepkhvadze with AI assistance (see methodology note)
 
 ### How to read this document
 
-This is the evidence file for the case. Every quotation and figure in the Main Case and the Technical Supplement should trace back to an entry here, and every entry here traces to a numbered source file in the repository's `sources/` folder (S01–S31).
+This is the evidence file for the case. Every quotation and figure in the Main Case and the Technical Supplement should trace back to an entry here, and every entry here traces to a numbered source file in the repository's `sources/` folder (S01–S33).
 
 Three labels appear throughout:
 
@@ -33,6 +33,8 @@ Three labels appear throughout:
 | S04 | Fiscal 2022 Annual Report (original LEAP targets) and 2023 proxy statement | 2023 | sec.gov/Archives/edgar/data/315189/000110465923002981/tm2223704d3_ars.pdf | The 2026 targets Deere set in 2022, including 50% highly engaged acres and a fully autonomous battery-electric tractor |
 | S05 | Form 10-Q, first quarter fiscal 2026 | 2026-02 | s22.q4cdn.com/…/Deere-Company-Q1-2026-10-Q.pdf | R&D expense line ($554M vs. $526M; column reading confirmed by the author) |
 | S12 | See & Spray results releases (2024 and 2025) | 2024-09-18; 2025-11-04 | deere.com/en/news/all-news/see-spray-herbicide-savings; deere.com/en/news/all-news/see-spray-technology-across-5-million-acres | Herbicide savings, acreage, the pay-per-acre Application Savings Guarantee |
+| S32 | Investor Day 2025 transcript (Deere PDF) | 2025-12-09 | s22.q4cdn.com/253594569/files/doc_downloads/2025/12/09/John-Deere-NYSE-Investor-Day-Transcript.pdf | May's own spoken words on Smart Industrial and investing through the cycle |
+| S33 | Investor Day 2025 transcript (StockAnalysis copy; **preparer unknown**) | 2025-12 | stockanalysis.com/stocks/de/transcripts/424411-investor-day-2025 | Cross-check of S32 wording |
 | S31 | Business Roundtable member biography of John C. May | undated | businessroundtable.org/members/john-c.-may | May's roles before CEO, including chief information officer and president of agricultural solutions |
 | S25 | Directors & Boards roster entry for John C. May | 2022 | directorsandboards.com/roster_individual/john-c-may | May's 1997 start at Deere after KPMG; earlier roles |
 | S26 | Form 10-K, fiscal 2025: business segments and products | 2025-11 | s22.q4cdn.com/253594569/files/doc_financials/2025/ar/2025-Deere-Company-Annual-Report.pdf | What the PPA segment makes |
@@ -79,7 +81,7 @@ Three labels appear throughout:
 |---|---|---|---|---|
 | S19 | NBIM *In Good Company* podcast: Nicolai Tangen interviews John May | 2026-09-02 | nbim.no/en/news-and-insights/podcast/2026/john-deere-ceo-farmings-future-autonomous-tractors-and-ai-in-the-field | Audio and video only; no transcript captured. Listed for completeness. **No quotation from this episode appears anywhere in the case.** |
 
-**Voice count.** Of the 31 sources, 9 are Deere itself (S01–S05, S12, S18, S24, S26). Another 5 are independent outlets reporting on Deere executives (S09, S10, S11, S14, S15), and their quotations are Deere's voice. Opposing or outside voices come from the FTC and state attorneys general (S06), wire services and farm groups (S07, S08), a farmer (S13), a governance trade publication (S25), a CEO association (S31, likely company-supplied), a right-to-repair advocate (S28), a legal research center (S29), NPR (S27), and analysts and consultancies (S16, S17, S20–S22, S30). The case has to work to give these outside voices real weight, because Deere's own voice dominates the technology results.
+**Voice count.** Of the 33 sources, 10 are Deere itself (S01–S05, S12, S18, S24, S26, S32), plus one copy of a Deere transcript (S33). Another 5 are independent outlets reporting on Deere executives (S09, S10, S11, S14, S15), and their quotations are Deere's voice. Opposing or outside voices come from the FTC and state attorneys general (S06), wire services and farm groups (S07, S08), a farmer (S13), a governance trade publication (S25), a CEO association (S31, likely company-supplied), a right-to-repair advocate (S28), a legal research center (S29), NPR (S27), and analysts and consultancies (S16, S17, S20–S22, S30). The case has to work to give these outside voices real weight, because Deere's own voice dominates the technology results.
 
 ---
 
@@ -103,6 +105,15 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 
 > "Smart Industrial strategy, launched in 2020, has transformed the business into a technology-driven leader focused on intelligent, connected machines and solutions for agriculture, construction, and forestry."
 > — Quartr summary of Deere's 2025 Investor Day (S02, verbatim, summary of company presentation)
+
+> "This wasn't simply a matter of repositioning or tweaking a business model."
+> — **John C. May**, Investor Day, Dec. 8, 2025 (S32, Deere transcript; wording matches a second copy, S33; transcript editing status not stated)
+
+> "We've built a framework that enables us to innovate and invest at higher levels, regardless of where we are in the cycle."
+> — **John C. May**, Investor Day, Dec. 8, 2025 (S32; S33 matches except for the comma)
+
+> "We've created some really industry leading technologies like automation through advanced sensor capabilities and autonomy."
+> — **John C. May**, Investor Day closing remarks, Dec. 8, 2025 (S32; S33 matches)
 
 ### Theme B: A downturn in Deere's core market
 
@@ -293,7 +304,7 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 
 ## 5. Gaps and cautions for the author
 
-1. **No first-person interview with John May could be quoted.** His voice in the case comes from written statements in earnings releases, which are prepared corporate text. The NBIM podcast (S19) could supply real interview quotes if the author listens and transcribes the passages with timestamps.
+1. **No first-person interview with John May could be quoted.** His voice comes mainly from written statements in earnings releases, which are prepared corporate text. The Investor Day transcript (S32, cross-checked against S33) adds his spoken remarks to investors, which are still a prepared company presentation, not an interview. The NBIM podcast (S19) could supply real interview quotes if the author listens and transcribes the passages with timestamps.
 2. **Technology results are Deere's own numbers.** See & Spray savings and engaged-acre counts are company-reported. No independent field study was captured, although the 2025 release mentions research by Beck's Hybrids.
 3. **Items still needing confirmation:** the 10% services-revenue postponement (S22, truncated and unattributed) and May's 2017 quotation (S23, outlet unknown). Now confirmed: the Blue River acquisition (S24), May's 1997 start (S25) and the R&D column reading (S05, checked by the author).
 4. **Edited interview.** Kovar's DTN quotations (S09) are edited. If used, the Main Case should paraphrase them or label them as from an edited interview.
