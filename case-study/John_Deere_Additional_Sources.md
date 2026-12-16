@@ -11,7 +11,7 @@ Prepared by Anastasia Vepkhvadze with AI assistance (see methodology note)
 
 ### How to read this document
 
-This is the evidence file for the case. Every quotation and figure in the Main Case and the Technical Supplement should trace back to an entry here, and every entry here traces to a numbered source file in the repository's `sources/` folder (S01–S24).
+This is the evidence file for the case. Every quotation and figure in the Main Case and the Technical Supplement should trace back to an entry here, and every entry here traces to a numbered source file in the repository's `sources/` folder (S01–S25).
 
 Three labels appear throughout:
 
@@ -33,6 +33,7 @@ Three labels appear throughout:
 | S04 | Fiscal 2022 Annual Report (original LEAP targets) and 2023 proxy statement | 2023 | sec.gov/Archives/edgar/data/315189/000110465923002981/tm2223704d3_ars.pdf | The 2026 targets Deere set in 2022, including 50% highly engaged acres and a fully autonomous battery-electric tractor |
 | S05 | Form 10-Q, first quarter fiscal 2026 | 2026-02 | s22.q4cdn.com/…/Deere-Company-Q1-2026-10-Q.pdf | R&D expense line ($554M vs. $526M; column reading to be confirmed) |
 | S12 | See & Spray results releases (2024 and 2025) | 2024-09-18; 2025-11-04 | deere.com/en/news/all-news/see-spray-herbicide-savings; deere.com/en/news/all-news/see-spray-technology-across-5-million-acres | Herbicide savings, acreage, the pay-per-acre Application Savings Guarantee |
+| S25 | Directors & Boards roster entry for John C. May | 2022 | directorsandboards.com/roster_individual/john-c-may | May's 1997 start at Deere after KPMG; earlier roles |
 | S24 | Form 10-K, fiscal 2017, Note 4 (Acquisitions) | 2017-12-18 | sec.gov/Archives/edgar/data/315189/000104746917007719 | Blue River acquisition date, cost and purpose |
 | S18 | John C. May official biography (plus MarketScreener career data and the May 2026 CFO release) | accessed 2026-12-15 | deere.com/en/our-company/leadership/may-john-c | May's role, tenure, education, scope of the company |
 
@@ -72,7 +73,7 @@ Three labels appear throughout:
 |---|---|---|---|---|
 | S19 | NBIM *In Good Company* podcast: Nicolai Tangen interviews John May | 2026-09-02 | nbim.no/en/news-and-insights/podcast/2026/john-deere-ceo-farmings-future-autonomous-tractors-and-ai-in-the-field | Audio and video only; no transcript captured. Listed for completeness. **No quotation from this episode appears anywhere in the case.** |
 
-**Voice count.** Of the 24 sources, 8 are Deere itself (S01–S05, S12, S18, S24). Another 5 are independent outlets reporting on Deere executives (S09, S10, S11, S14, S15), and their quotations are Deere's voice. Opposing or outside voices come from the FTC and state attorneys general (S06), wire services and farm groups (S07, S08), a farmer (S13), and analysts and consultancies (S16, S17, S20–S22). The case has to work to give these outside voices real weight, because Deere's own voice dominates the technology results.
+**Voice count.** Of the 25 sources, 8 are Deere itself (S01–S05, S12, S18, S24). Another 5 are independent outlets reporting on Deere executives (S09, S10, S11, S14, S15), and their quotations are Deere's voice. Opposing or outside voices come from the FTC and state attorneys general (S06), wire services and farm groups (S07, S08), a farmer (S13), a governance trade publication (S25), and analysts and consultancies (S16, S17, S20–S22). The case has to work to give these outside voices real weight, because Deere's own voice dominates the technology results.
 
 ---
 
@@ -235,7 +236,7 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 
 | Date | Event | Source |
 |---|---|---|
-| 1997 | John May joins Deere after working at KPMG Peat Marwick | S23 (unknown outlet; consistent with S18 career data) |
+| 1997 | John May joins Deere after five years as a management consultant at KPMG Peat Marwick | S25 (Directors & Boards); consistent with S23 |
 | Sept 2017 | Deere acquires Blue River Technology (Sunnyvale, Calif.; computer vision and machine learning) for ~$284M net of cash plus $21M escrow | S24 (SEC 10-K); consistent with S23's $305M |
 | Nov 2019 | May becomes CEO of Deere & Company | S18 |
 | 2020 | Deere launches its Smart Industrial strategy | S02 |

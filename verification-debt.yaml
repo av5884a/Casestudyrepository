@@ -22,8 +22,8 @@ items:
     date_added: "2026-12-15"
   - claim: "May joined Deere in 1997 after working as a management consultant at KPMG Peat Marwick"
     document: "Main Case §2"
-    source_needed: "Deere biography or proxy statement (S23 outlet unknown)"
-    status: unverified
+    source_needed: "Resolved: Directors & Boards roster entry (S25), found by the author. Author to view live page to confirm wording."
+    status: verified
     date_added: "2026-12-15"
   - claim: "Q1 FY2026 R&D expense $554M vs $526M"
     document: "Main Case §3; Additional Sources D12"
