@@ -108,7 +108,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 |---|--------|------|------|-----------|--------------|------------|----------|
 | S16 | McKinsey Global Farmer Insights 2024 & 2026 | T2 | 2024-10; 2026-09 | McKinsey | INTERESTED (consultancy's own survey) | reports/S16_McKinsey_Global_Farmer_Insights_2024_2026.md | 5,500 farmers; more selective spending; 24% global digital agronomy; US 74% use ≥1 tech (2024) |
 | S17 | Ag equipment market size | T2 | 2026 | Grand View; MarketsandMarkets | INTERESTED (report vendors) | reports/S17_Ag_equipment_market_size_estimates.md | $133B–$184B (2026) depending on scope; major OEMs; CNH/AGCO strategies |
-| S20 | S&P Global — Deere 2026 rebound outlook | T2 | 2026-03 | S&P Global MI (Visible Alpha) | INDEPENDENT | reports/S20_SP_Global_Deere_2026_rebound_2026-03.md | PPA sales −17% in 2025, consensus −6% in 2026 to $16.2B; group revenue +4% to $47.6B |
+| S20 | S&P Global — Deere 2026 rebound outlook | T2 | 2026-04-01 | S&P Global MI (Visible Alpha) | INDEPENDENT | reports/S20_SP_Global_Deere_2026_rebound_2026-04-01.md | PPA sales −17% in 2025, consensus −6% in 2026 to $16.2B; group revenue +4% to $47.6B |
 | S21 | Morningstar — Deere earnings (FY25 Q3) | T2 | 2025 | Morningstar | INDEPENDENT | reports/S21_Morningstar_Deere_earnings_2025.md | "wide-moat"; NA large ag weakest; FV $550 |
 | S22 | Investing.com — Deere SWOT (analyst summary) | T2 | 2025–26 | Investing.com | UNKNOWN (unattributed summary) | reports/S22_Investing_com_Deere_SWOT_analyst_summary.md | 10% services revenue goal postponed (truncated); 2/3 growth from equipment; ~28.5x P/E |
 

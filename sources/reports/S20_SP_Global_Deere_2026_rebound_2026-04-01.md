@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Publisher / outlet | S&P Global Market Intelligence (citing Visible Alpha consensus) |
-| Date published | 2026-03 |
+| Date published | 2026-04-01 (page header "Research — April 1, 2026", by Manali Baua; the URL path says /2026/03/, which is why it was first recorded as March. Corrected 2026-12-15 after the author flagged it.) |
 | URL | https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/03/deere-looks-to-construction-and-compact-equipment-for-2026-rebound |
 | Accessed | 2026-12-15 |
 | Tier | T2 (partial) |

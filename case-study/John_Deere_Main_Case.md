@@ -43,7 +43,7 @@ At its December 2025 Investor Day, Deere refined those ambitions to 2030 (S02):
 
 - 600 million engaged acres, with 50% highly engaged
 - 1 million monthly unique digital users
-- a 20% operating return on sales for equipment operations, measured at mid-cycle
+- a 20% operating return on sales and a 45% operating return on assets for equipment operations, measured at mid-cycle
 - about 10% annual growth in net sales
 - software-as-a-service as a named lever for growth
 
@@ -73,15 +73,15 @@ Other measures told a different story. The same report showed 147 million highly
 
 The gap matters because "highly engaged" acres are where Deere can sell more software and services. A farmer who only lets a machine upload data is engaged. A farmer who uses that data to make agronomic decisions, and may pay for features to do so, is the customer the recurring-revenue model needs.
 
-Outside observers were also cautious about timing. An unattributed analyst summary published by Investing.com said Deere's revenue growth strategy "appears back-half loaded, with two-thirds expected from traditional equipment sales growth and one-third from services and technology utilization" (S22). The same summary reported that Deere's goal of earning 10% of revenue from services had been pushed back; that claim could not be confirmed against a named analyst and is treated here as unverified. Morningstar continued to rate Deere as a "wide-moat" company (S21), and the market valued its shares at roughly 28.5 times guided earnings (S22).
+An unattributed analyst summary published by Investing.com said Deere's revenue growth strategy "appears back-half loaded, with two-thirds expected from traditional equipment sales growth and one-third from services and technology utilization" (S22). The same summary said Deere had pushed back its goal of earning 10% of revenue from services, but it names no analyst, and the claim is unconfirmed. Morningstar continued to rate Deere as a "wide-moat" company (S21), and the market valued its shares at roughly 28.5 times guided earnings (S22).
 
 ---
 
 ### 6. The Squeeze
 
-Deere's customers were under real pressure. S&P Global Market Intelligence reported in March 2026 that consensus forecasts expected PPA sales to fall "a further 6% to $16.2 billion, albeit a smaller decline than the 17% contraction seen in 2025" (S20). The actual result was worse: PPA sales fell 9% to $15.7 billion (S01). McKinsey's 2026 survey of 5,500 farmers found that they were "becoming more selective in their spending in the face of economic pressures." Technology was still on the agenda, McKinsey said, but "technology adoption is becoming more sharply focused" (S16). Only 24% of farmers worldwide reported using digital agronomy tools.
+Deere's customers were under real pressure. S&P Global Market Intelligence reported on April 1, 2026, that consensus forecasts expected PPA sales to fall "a further 6% to $16.2 billion, albeit a smaller decline than the 17% contraction seen in 2025" (S20). The actual result was worse: PPA sales fell 9% to $15.7 billion (S01). McKinsey's 2026 survey of 5,500 farmers found that they were "becoming more selective in their spending in the face of economic pressures." Technology was still on the agenda, McKinsey said, but "technology adoption is becoming more sharply focused" (S16). Only 24% of farmers worldwide reported using digital agronomy tools.
 
-Through 2026 May's language tracked the downturn. In February he said "the global large agriculture industry continues to experience challenges." In May he said Deere "remains firmly committed to supporting their success through disciplined operations and resilience." By August he said the company believed "2026 represents the bottom of the current cycle" (S10). Bloomberg reported that Deere had recalled about 275 workers to its Iowa factories by then.
+May's language mixed caution with confidence. In February, as Deere raised its profit outlook, he said "the global large agriculture industry continues to experience challenges" but also that "2026 represents the bottom of the current cycle" (S10). Bloomberg reported that Deere had recalled about 275 workers to its Iowa factories since the start of the year. In May he said Deere "remains firmly committed to supporting their success through disciplined operations and resilience" (S10).
 
 Deere responded to the squeeze by making technology cheaper to get into. Kovar said the company was "lowering the barrier to entry to amazing technologies like ExactShot fertilizer systems, See & Spray sprayer systems and a combine automation system so that more farmers can afford to get into the technology" (S15). Deere bundled a display, a StarFire receiver and a JDLink modem into a lower-priced Precision Essentials kit, and Kovar said it had lowered prices on almost 190,000 parts over the previous 12 months (S09, edited interview). Matt Percy, Deere's vice president of technology commercialization, said the company was also offering precision upgrades for older machines already on farms (S14).
 

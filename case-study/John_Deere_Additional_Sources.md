@@ -72,7 +72,7 @@ Three labels appear throughout:
 |---|---|---|---|---|
 | S16 | McKinsey Global Farmer Insights 2024 and 2026 | 2024-10; 2026-09 | mckinsey.com/industries/agriculture/our-insights/global-farmer-insights | Farmer technology adoption and spending selectivity (interested: McKinsey describing its own survey) |
 | S17 | Grand View Research; MarketsandMarkets market-size pages | 2026 | grandviewresearch.com/industry-analysis/agriculture-equipment-market | Market size range; competitor strategies (interested: report vendors) |
-| S20 | S&P Global Market Intelligence (Visible Alpha consensus) | 2026-03 | spglobal.com/market-intelligence/en/news-insights/research/2026/03/deere-looks-to-construction-and-compact-equipment-for-2026-rebound | Consensus view of Deere's largest division |
+| S20 | S&P Global Market Intelligence (Visible Alpha consensus), by Manali Baua | 2026-04-01 | spglobal.com/market-intelligence/en/news-insights/research/2026/03/deere-looks-to-construction-and-compact-equipment-for-2026-rebound | Consensus view of Deere's largest division |
 | S21 | Morningstar equity research | 2025 | morningstar.com/stocks/deere-earnings-north-american-ag-still-weak-company-holding-steady-prepped-2026 | "Wide-moat" view; North American large ag weakness |
 | S30 | Zacks Investment Research via Nasdaq | 2026-07 | nasdaq.com/articles/will-deere-benefit-settling-its-ftc-right-repair-dispute | Deere keeps investing in repair tools and services |
 | S22 | Investing.com analyst SWOT summary (**unattributed**) | 2025–26 | uk.investing.com/news/-4690949 | Report that the 10% services-revenue goal was postponed; valuation |
@@ -126,7 +126,7 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 > — **John C. May**, second-quarter statement, as reported by Bloomberg, May 21, 2026 (S10, verbatim, company statement)
 
 > "These positive developments reinforce our belief that 2026 represents the bottom of the current cycle and provides us with a strong foundation for accelerated growth going forward."
-> — **John C. May**, third-quarter statement, as reported by Bloomberg, August 2026 (S10, verbatim, company statement)
+> — **John C. May**, first-quarter statement, as reported by Bloomberg, Feb. 19, 2026 (S10, verbatim, company statement)
 
 > "We recognize the ag economy is in a tough spot at the moment, and we're working hard to make sure we can help farmers become more productive and more profitable through using our equipment and technology solutions, but it's tough out there."
 > — **Deanna Kovar**, President, Worldwide Agriculture & Turf Division, to Drovers, Feb. 13, 2026 (S15, verbatim, company executive)
@@ -218,7 +218,7 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 > — Investing.com analyst SWOT summary (S22, verbatim, unattributed)
 
 > "By contrast, the production and precision agriculture division, Deere's largest unit, is expected to remain a drag, with sales falling a further 6% to $16.2 billion, albeit a smaller decline than the 17% contraction seen in 2025."
-> — S&P Global Market Intelligence, March 2026, citing Visible Alpha consensus (S20, verbatim, independent)
+> — S&P Global Market Intelligence, Apr. 1, 2026, citing Visible Alpha consensus (S20, verbatim, independent)
 
 > "Our biennial global survey of 5,500 farmers finds that they are becoming more selective in their spending in the face of economic pressures."
 > — McKinsey Global Farmer Insights 2026 (S16, verbatim, interested: consultancy's own survey)
@@ -237,13 +237,13 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 | D3 | Production & Precision Ag Q4 net sales | $4.018B, down 15% | Q4 fiscal 2026 | S01 | Company | Q4 operating profit $406M, down 33%; margin 10.1% |
 | D4 | Construction & Forestry Q4 net sales | $3.793B, up 12% | Q4 fiscal 2026 | S01 | Company | Diversification offsetting large ag |
 | D5 | Small Ag & Turf Q4 net sales | $2.703B, up 10% | Q4 fiscal 2026 | S01 | Company | |
-| D5a | Full-year segment net sales | PPA $15.682B (−9%); Small Ag & Turf $11.739B (+15%); Construction & Forestry $13.871B (+22%) | Fiscal 2026 vs. 2025 | S01 | Company | Sum equals $41.292B equipment net sales. Revenue growth came from outside large agriculture. PPA's actual $15.7B came in below the $16.2B consensus S&P reported in March (S20) |
+| D5a | Full-year segment net sales | PPA $15.682B (−9%); Small Ag & Turf $11.739B (+15%); Construction & Forestry $13.871B (+22%) | Fiscal 2026 vs. 2025 | S01 | Company | Sum equals $41.292B equipment net sales. Revenue growth came from outside large agriculture. PPA's actual $15.7B came in below the $16.2B consensus S&P reported on Apr. 1, 2026 (S20) |
 | D6 | Fiscal 2027 net income outlook | $4.50–5.25B | Issued 2026-11-25 | S01 | Company | Includes a $0.25–0.40B one-time pension charge |
 | D7 | Tenna acquisition | $439M, net of cash | Fiscal 2026 | S01 (via Benzinga) | Company / press | Construction-technology company |
-| D8 | Production & Precision Ag sales decline | −17% | Fiscal 2025 | S20 | Independent | Consensus expected a further −6% to $16.2B in 2026 |
+| D8 | Production & Precision Ag sales decline | −17% | Fiscal 2025 | S20 | Independent | Consensus (Apr. 1, 2026) expected a further −6% to $16.2B in 2026 |
 | D9 | Consecutive years of double-digit declines in PPA | 3 | 2024–2026 | S09 | Edited interview | Kovar's statement |
 | D10 | Tariff expense | ~$1.2B, three times 2025 | 2026 | S09 | Edited interview | Kovar's statement |
-| D11 | Recalled factory workers | ~275 | 2026 (through August) | S10 | Independent (Bloomberg) | Iowa factories |
+| D11 | Recalled factory workers | ~275 | Callbacks since the start of 2026, as of Feb. 19, 2026 | S10 | Independent (Bloomberg) | Iowa factories |
 | D12 | R&D expense, Q1 | $554M vs. $526M | Q1 fiscal 2026 vs. Q1 fiscal 2025 | S05 | Company (filing) | Column reading to confirm |
 | D13 | Connected machines | ~1 million | 2025 | S02, S03 | Company | |
 | D14 | Engaged acres (Operations Center) | ~500 million | 2025 | S02, S03 | Company | Goal: 600M by 2030 |
@@ -289,6 +289,7 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 | Fiscal 2025 | Production & Precision Ag sales fall about 17% | S20 |
 | Nov 4, 2025 | See & Spray: >5M acres, nearly 50% herbicide reduction; Application Savings Guarantee launched for 2025 | S12 |
 | Dec 8, 2025 | Investor Day: refined LEAP Ambitions to 2030 | S02 |
+| Feb 19, 2026 | Q1 fiscal 2026: Deere raises its profit outlook; May calls 2026 "the bottom of the current cycle" | S10 |
 | Feb 24, 2026 | Q1 fiscal 2026: May cites "sustained investment in research and development throughout the cycle" | S10 |
 | Mar 10, 2026 | Kovar interview: $1.2B tariff expense; third straight year of double-digit PPA declines | S09 |
 | Apr 6, 2026 | $99M class-action right-to-repair settlement filed (proposed) | S08 |
@@ -297,7 +298,7 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 | May 21, 2026 | Q2 fiscal 2026: "While our customers face ongoing challenges…" | S10 |
 | July 8, 2026 | FTC and states file a proposed 10-year stipulated order opening repair tools to farmers and independent shops; Deere agrees to comply pending court entry | S06, S07, S35 |
 | Jan 19, 2027 (scheduled) | Final approval hearing for the class-action settlement | S34 |
-| Aug 2026 | Q3 fiscal 2026: May calls 2026 "the bottom of the current cycle" | S10 |
+
 | Sept 2, 2026 | May interviewed on NBIM's *In Good Company* podcast | S19 |
 | Sept 2026 | Deere launches JD, a generative AI assistant in Operations Center | S13 |
 | Sept 2026 | McKinsey survey: farmers "becoming more selective in their spending" | S16 |
