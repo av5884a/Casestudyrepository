@@ -107,17 +107,11 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 > "Our sustained investment in research and development throughout the cycle is yielding measurable results as we move toward launching a wide range of innovative products and solutions across all business segments."
 > — **John C. May**, first-quarter fiscal 2026 statement, as reported by DTN, Feb. 24, 2026 (S10, verbatim, company statement)
 
-> "Smart Industrial strategy, launched in 2020, has transformed the business into a technology-driven leader focused on intelligent, connected machines and solutions for agriculture, construction, and forestry."
-> — Quartr summary of Deere's 2025 Investor Day (S02, verbatim, summary of company presentation)
-
 > "This wasn't simply a matter of repositioning or tweaking a business model."
 > — **John C. May**, Investor Day, Dec. 8, 2025 (S32, Deere transcript; wording matches a second copy, S33; transcript editing status not stated)
 
 > "We've built a framework that enables us to innovate and invest at higher levels, regardless of where we are in the cycle."
 > — **John C. May**, Investor Day, Dec. 8, 2025 (S32; S33 matches except for the comma)
-
-> "We've created some really industry leading technologies like automation through advanced sensor capabilities and autonomy."
-> — **John C. May**, Investor Day closing remarks, Dec. 8, 2025 (S32; S33 matches)
 
 ### Theme B: A downturn in Deere's core market
 
@@ -129,9 +123,6 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 
 > "These positive developments reinforce our belief that 2026 represents the bottom of the current cycle and provides us with a strong foundation for accelerated growth going forward."
 > — **John C. May**, first-quarter statement, as reported by Bloomberg, Feb. 19, 2026 (S10, verbatim, company statement)
-
-> "We recognize the ag economy is in a tough spot at the moment, and we're working hard to make sure we can help farmers become more productive and more profitable through using our equipment and technology solutions, but it's tough out there."
-> — **Deanna Kovar**, President, Worldwide Agriculture & Turf Division, to Drovers, Feb. 13, 2026 (S15, verbatim, company executive)
 
 > "John Deere has seen three years in a row in the production and precision ag segments double-digit down sales."
 > — **Deanna Kovar**, DTN/Progressive Farmer, Mar. 10, 2026 (S09, **edited interview**)
@@ -149,9 +140,6 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 
 > "By aligning the technology cost ($1/fallow acre or $5/in-crop acre) with the benefit delivered by the technology (unsprayed acres), John Deere is even more accountable to deliver ongoing value that is more affordable, accessible, and adaptable."
 > — Deere release on the Application Savings Guarantee, Nov. 4, 2025 (S12, verbatim, company)
-
-> "For the average monthly digital users — unique users, unique an important word there — they can walk through the digital door for us in a multitude of ways … Operations Center is one, MyFinancials is another, Equipment Mobile is another, Shop.Deere.com, and so on."
-> — **Jahmy Hindman**, SVP and Chief Technology Officer, Investor Day, as reported by Digital Commerce 360, Dec. 11, 2025 (S02, verbatim; the ellipsis joins two consecutive sentences the article quotes together)
 
 > "We're lowering the barrier to entry to amazing technologies like ExactShot fertilizer systems, See & Spray sprayer systems and a combine automation system so that more farmers can afford to get into the technology."
 > — **Deanna Kovar**, to Drovers, Feb. 13, 2026 (S15, verbatim, company executive)
@@ -172,9 +160,6 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 
 > "Our agriculture, construction and commercial landscaping customers all have work that must get done at certain times of the day and year, yet there is not enough available and skilled labor to do the work."
 > — **Jahmy Hindman**, CES 2025 (S11, verbatim)
-
-> "They watch the work being done, but they don't have to worry about who is going to do the work."
-> — **Jahmy Hindman**, CES 2025, as reported by DTN (S11, verbatim)
 
 > "will be able to do every job a tractor does on the farm, fall tillage, spring tillage, planting and grain cart operations"
 > — **Willy Pell**, Blue River Technology (Deere subsidiary), CES 2025, as reported by DTN (S11, verbatim fragment)
