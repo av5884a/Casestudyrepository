@@ -37,8 +37,8 @@ items:
     date_added: "2026-12-15"
   - claim: "PPA makes combines, planters, sprayers and high-horsepower tractors (general description, written from AI general knowledge)"
     document: "Main Case §1"
-    source_needed: "Deere 10-K segment description"
-    status: unverified
+    source_needed: "Resolved: replaced with the product list from the fiscal 2025 Form 10-K (S26), at the author's request. Removed 'most profitable' and 'that Deere is known for' (not in any source)."
+    status: removed
     date_added: "2026-12-15"
   - claim: "Kovar date and wording in Drovers interview (S15)"
     document: "Main Case §6; Additional Sources Themes B-C"
