@@ -27,8 +27,8 @@ items:
     date_added: "2026-12-15"
   - claim: "Q1 FY2026 R&D expense $554M vs $526M"
     document: "Main Case §3; Additional Sources D12"
-    source_needed: "Confirm column reading in Q1 FY2026 10-Q (S05)"
-    status: unverified
+    source_needed: "Resolved: author checked the Q1 FY2026 10-Q (S05) on 2026-12-15 and confirmed $554M (Q1 FY2026) vs $526M (Q1 FY2025)."
+    status: verified
     date_added: "2026-12-15"
   - claim: "Deere's 10% services-revenue goal was pushed back"
     document: "Main Case §5 (stated as unverified); Additional Sources Theme F"

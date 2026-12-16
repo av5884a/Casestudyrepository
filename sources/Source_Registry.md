@@ -70,7 +70,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | S03 | 2025 Business Impact Report | T2 | 2026 | Annual impact report | COMPANY | financial/S03_Deere_2025_Business_Impact_Report.md | $45.68B; ~500M engaged acres; 147M highly engaged; 409K monthly digital users |
 | S04 | FY2022 Annual Report — original LEAP targets; 2023 proxy | T2 | 2023 | SEC filings | COMPANY | financial/S04_Deere_FY2022_Annual_Report_original_LEAP_targets.md | 2026 targets: 500M engaged acres, 50% highly engaged, autonomous battery-electric tractor |
 | S24 | FY2017 Form 10-K — Note 4, Blue River acquisition | T2 | 2017-12-18 | SEC filing | COMPANY | financial/S24_Deere_FY2017_10-K_Blue_River_acquisition.md | Acquired Sept 2017; ~$284M net of cash + $21M escrow; computer vision and machine learning |
-| S05 | Q1 FY2026 Form 10-Q — R&D line | T2 | 2026-02 | SEC filing | COMPANY | financial/S05_Deere_Q1_FY2026_10-Q_R&D.md | R&D $554M vs $526M (column reading to confirm) |
+| S05 | Q1 FY2026 Form 10-Q — R&D line | T2 | 2026-02 | SEC filing | COMPANY | financial/S05_Deere_Q1_FY2026_10-Q_R&D.md | R&D $554M vs $526M (column reading confirmed by author 2026-12-15) |
 
 ---
 

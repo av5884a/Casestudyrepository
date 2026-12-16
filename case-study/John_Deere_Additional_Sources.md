@@ -31,7 +31,7 @@ Three labels appear throughout:
 | S02 | Investor Day 2025: refined LEAP Ambitions (Deere PDF; Quartr summary; Digital Commerce 360 report) | 2025-12-08 | s22.q4cdn.com/253594569/files/doc_downloads/2025/12/JD_LeapAmbitions_2025_F.pdf | 2030 goals: 600M engaged acres, 1M monthly digital users, 20% operating return on sales, SaaS as a growth lever |
 | S03 | 2025 Business Impact Report | 2026 | s22.q4cdn.com/…/Business_Impact_Report_2025.pdf | Fiscal 2025 digital adoption: ~500M engaged acres, 147M highly engaged, 1M connected machines, 409K monthly digital users |
 | S04 | Fiscal 2022 Annual Report (original LEAP targets) and 2023 proxy statement | 2023 | sec.gov/Archives/edgar/data/315189/000110465923002981/tm2223704d3_ars.pdf | The 2026 targets Deere set in 2022, including 50% highly engaged acres and a fully autonomous battery-electric tractor |
-| S05 | Form 10-Q, first quarter fiscal 2026 | 2026-02 | s22.q4cdn.com/…/Deere-Company-Q1-2026-10-Q.pdf | R&D expense line ($554M vs. $526M; column reading to be confirmed) |
+| S05 | Form 10-Q, first quarter fiscal 2026 | 2026-02 | s22.q4cdn.com/…/Deere-Company-Q1-2026-10-Q.pdf | R&D expense line ($554M vs. $526M; column reading confirmed by the author) |
 | S12 | See & Spray results releases (2024 and 2025) | 2024-09-18; 2025-11-04 | deere.com/en/news/all-news/see-spray-herbicide-savings; deere.com/en/news/all-news/see-spray-technology-across-5-million-acres | Herbicide savings, acreage, the pay-per-acre Application Savings Guarantee |
 | S25 | Directors & Boards roster entry for John C. May | 2022 | directorsandboards.com/roster_individual/john-c-may | May's 1997 start at Deere after KPMG; earlier roles |
 | S24 | Form 10-K, fiscal 2017, Note 4 (Acquisitions) | 2017-12-18 | sec.gov/Archives/edgar/data/315189/000104746917007719 | Blue River acquisition date, cost and purpose |
@@ -271,7 +271,7 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 
 1. **No first-person interview with John May could be quoted.** His voice in the case comes from written statements in earnings releases, which are prepared corporate text. The NBIM podcast (S19) could supply real interview quotes if the author listens and transcribes the passages with timestamps.
 2. **Technology results are Deere's own numbers.** See & Spray savings and engaged-acre counts are company-reported. No independent field study was captured, although the 2025 release mentions research by Beck's Hybrids.
-3. **Three items need confirmation before the Main Case states them as fact:** the 10% services-revenue postponement (S22, truncated and unattributed), May's 2017 quotation (S23, outlet unknown; the Blue River acquisition is now confirmed by S24), and the R&D column reading (S05).
+3. **Items still needing confirmation:** the 10% services-revenue postponement (S22, truncated and unattributed) and May's 2017 quotation (S23, outlet unknown). Now confirmed: the Blue River acquisition (S24), May's 1997 start (S25) and the R&D column reading (S05, checked by the author).
 4. **Edited interview.** Kovar's DTN quotations (S09) are edited. If used, the Main Case should paraphrase them or label them as from an edited interview.
 5. **Market-size estimates disagree** by roughly $50B because of differing scope (S17). Use a range with attribution.
 

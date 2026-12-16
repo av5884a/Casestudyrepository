@@ -49,7 +49,7 @@ At its December 2025 Investor Day, Deere refined those ambitions to 2030 (S02):
 
 Chief Technology Officer Jahmy Hindman explained to investors how Deere counts its digital users: "they can walk through the digital door for us in a multitude of ways," he said, naming Operations Center, MyFinancials, Equipment Mobile and Shop.Deere.com (S02, as reported by Digital Commerce 360).
 
-To keep investing, Deere kept spending on research and development during the slump. In February 2026, May said: "Our sustained investment in research and development throughout the cycle is yielding measurable results as we move toward launching a wide range of innovative products and solutions across all business segments" (S10). Deere's first-quarter filing showed R&D expense of $554 million, up from $526 million a year earlier (S05; the column reading is flagged for confirmation).
+To keep investing, Deere kept spending on research and development during the slump. In February 2026, May said: "Our sustained investment in research and development throughout the cycle is yielding measurable results as we move toward launching a wide range of innovative products and solutions across all business segments" (S10). Deere's first-quarter filing showed R&D expense of $554 million, up from $526 million a year earlier (S05).
 
 ---
 
