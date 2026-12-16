@@ -32,7 +32,7 @@ items:
     date_added: "2026-12-15"
   - claim: "Deere's 10% services-revenue goal was pushed back"
     document: "Main Case §5 (stated as unverified); Additional Sources Theme F"
-    source_needed: "Named analyst report or Deere statement (S22 truncated, unattributed)"
+    source_needed: "Named analyst report or Deere statement (S22 truncated, unattributed). Author decision 2026-12-15: keep in the Main Case, explicitly labeled as unconfirmed."
     status: flagged
     date_added: "2026-12-15"
   - claim: "PPA makes combines, planters, sprayers and high-horsepower tractors (general description, written from AI general knowledge)"
