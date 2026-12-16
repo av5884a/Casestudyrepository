@@ -24,5 +24,5 @@ Captured by Claude (AI) through web search on 2026-12-15. Text under "Verbatim e
 - "We're lowering the barrier to entry to amazing technologies like ExactShot fertilizer systems, See & Spray sprayer systems and a combine automation system so that more farmers can afford to get into the technology."
 
 ### Caution
-Publication date not captured; confirm before using any time-sensitive claim.
+Publication date confirmed by the author on the live page: Feb. 13, 2026.
 

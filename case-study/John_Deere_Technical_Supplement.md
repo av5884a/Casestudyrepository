@@ -19,9 +19,9 @@ Deere & Company reports four segments. Three sell equipment; the fourth, John De
 | Small Agriculture & Turf (SAT) | Equipment for dairy and livestock, high-value crops, and turf and utility customers | $11.7B | +15% |
 | Construction & Forestry (C&F) | Earthmoving, forestry and roadbuilding machines | $13.9B | +22% |
 
-*Sources: segment sales from the fiscal 2026 earnings release (S01); product descriptions from Deere's 10-K filings (S26, S37). SAT and C&F descriptions are from the fiscal 2022 and 2025 10-Ks.*
+*Sources: segment sales from the fiscal 2026 earnings release (S01); product descriptions from Deere's 10-K filings (S26, S37). SAT and C&F descriptions are from the fiscal 2022 10-K (S37).*
 
-PPA serves what Deere calls "production-scale growers of large grains, small grains, cotton, and sugarcane" (S37). These are the large farms whose spending fell in 2024–2026 and whose adoption of digital tools drives the engaged-acre metrics discussed below.
+PPA serves what Deere calls "production-scale growers of large grains, small grains, cotton, and sugarcane" (S37). These are the large farms whose spending fell in 2025 and 2026 (S20, S01) and whose adoption of digital tools drives the engaged-acre metrics discussed below.
 
 ### 2. The Industry
 
@@ -29,12 +29,12 @@ PPA serves what Deere calls "production-scale growers of large grains, small gra
 
 **Competitors.** MarketsandMarkets lists the industry's leading manufacturers as Deere, AGCO, CNH Industrial, Kubota and CLAAS (S17). Two of them are pursuing similar technology strategies:
 
-- **CNH Industrial** is "accelerating its transformation into a precision agriculture and autonomy-led farm equipment leader."
-- **AGCO** is pursuing "a precision agriculture and retrofit-led autonomy strategy aimed at democratizing smart farming technologies across both mixed and non-proprietary equipment fleets."
+- **CNH Industrial**, according to MarketsandMarkets, is "accelerating its transformation into a precision agriculture and autonomy-led farm equipment leader."
+- **AGCO**, according to MarketsandMarkets, is pursuing "a precision agriculture and retrofit-led autonomy strategy aimed at democratizing smart farming technologies across both mixed and non-proprietary equipment fleets."
 
 AGCO's approach matters for Deere. Selling technology that works on any brand of machine competes directly with a strategy built around Deere's own connected equipment.
 
-**Farmer adoption.** McKinsey's surveys of about 5,500 farmers found that 74% of U.S. farmers used at least one agricultural technology in 2024, compared with 46% in Europe and 53% in Brazil. In 2026, only 24% of farmers worldwide reported using digital agronomy tools (S16). McKinsey runs and publishes these surveys itself.
+**Farmer adoption.** McKinsey's 2024 survey of about 4,400 farmers found that 74% of U.S. farmers used at least one agricultural technology in 2024, compared with 46% in Europe and 53% in Brazil. In its 2026 survey of 5,500 farmers, only 24% worldwide reported using digital agronomy tools (S16). McKinsey runs and publishes these surveys itself.
 
 ### 3. How the Technology Fits Together
 
@@ -66,12 +66,12 @@ Deere tracks digital adoption with two measures, both defined in its Investor Da
 |---|---|---|---|---|
 | Engaged acres | 455M | ~500M | 500M | 600M |
 | Highly engaged acres | 125M | 147M | — | — |
-| Highly engaged share (derived) | ~27.5% | ~29% | 50% | 50% |
+| Highly engaged share (derived) | ~27.5% | ~29.4% | 50% | 50% |
 | Connected machines | 775K | ~1M | — | — |
 
 *Sources: S36 (2024), S03 (2025), S04 (2026 target), S02 (2030 target). The highly engaged share is calculated: 125 ÷ 455 and 147 ÷ 500.*
 
-On these figures, the highly engaged share rose about 1.5 points in a year. At that pace, it would take well over a decade to reach 50%. This is a simple extrapolation for discussion, not a forecast.
+On these figures, the highly engaged share rose about 1.9 points in a year (27.5% to 29.4%). At that pace, reaching 50% would take roughly a decade ((50 − 29.4) ÷ 1.9 ≈ 10.7 years). This is a simple extrapolation for discussion, not a forecast.
 
 ### 5. How Deere Makes Money from Technology
 
@@ -86,7 +86,7 @@ Deere listed "SaaS" (software as a service) among its 2030 growth levers (S02). 
 
 ### 6. Right to Repair: Why Software Is the Issue
 
-Modern Deere equipment depends on onboard computers. To diagnose and repair it, a technician needs Deere's diagnostic software, called Service ADVISOR, which the National Agricultural Law Center describes as "necessary to interface with those systems and diagnose malfunctions to begin the repair process" (S29). The FTC and the states alleged that Deere made "the only software repair tools capable of performing all electronic repairs on Deere equipment" (S06).
+Modern Deere equipment depends on onboard computers. To diagnose and repair it, a technician needs Deere's diagnostic software, called Service ADVISOR, which the National Agricultural Law Center describes as "necessary to interface with those systems and diagnose malfunctions to begin the repair process" (S29). The Wisconsin Department of Justice, a co-plaintiff, summarized the allegation: Deere makes "the only software repair tools capable of performing all electronic repairs on Deere equipment" (S06).
 
 The proposed FTC order defines repair resources to include Deere's Operations Center PRO Service (S35). Under the class-action settlement, the resources "will be offered through a license or subscription model" (S29). Neither settlement was final as of December 15, 2026 (S34, S35).
 

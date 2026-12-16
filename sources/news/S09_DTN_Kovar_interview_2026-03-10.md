@@ -26,3 +26,6 @@ Captured by Claude (AI) on 2026-12-15 using a web fetch tool that returned an AI
 ### Summary (AI fetch tool — paraphrase only)
 - Interview took place at the 2026 Commodity Classic. Precision Essentials kit is about $2,500 (fetch summary — confirm before using).
 
+
+## Kovar's title (added 2026-12-15 after the independent verifier flagged it)
+Deere's Q3 fiscal 2026 earnings call transcript (FactSet CallStreet, Aug. 20, 2026; https://s22.q4cdn.com/253594569/files/doc_financials/2026/q3/DE-3Q26-Earnings-Call-Transcript.pdf) lists: "Deanna M. Kovar President-Worldwide Agriculture & Turf Division, Production & Precision Agriculture, and Americas and Australia, Deere & Co." The Main Case describes her as leading Deere's production and precision agriculture business.

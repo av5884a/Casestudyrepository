@@ -13,9 +13,9 @@ Central registry of all source materials for the case study, with quality tier c
 | Tier | Count | Description |
 |------|-------|-------------|
 | T1 — Primary | 0 | Full-text source in `sources/` folder |
-| T2 — Partial | 36 | Partial text, search-derived, or paywalled |
+| T2 — Partial | 37 | Partial text, search-derived, or paywalled |
 | T3 — Referenced | 1 | Cited but not in repo; unverified |
-| **Total** | **37** | |
+| **Total** | **38** | |
 
 > **Honest note on tiers (2026-12-15):** every source was captured through AI web search or an AI fetch tool, which returns extracts rather than full documents. That is why nothing is T1. Verbatim excerpts are marked as such in each file; AI-written summaries are marked "paraphrase only." Before submission, the author should open the live URL for any quote or number the Main Case relies on.
 
@@ -55,7 +55,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Speakers | Independence | Local File | Key Content |
 |---|--------|------|------|----------|--------------|------------|-------------|
-| S32 | Investor Day 2025 transcript (Deere PDF) | T2 | 2025-12-09 | Transcript | COMPANY | transcripts/S32_Deere_Investor_Day_2025_transcript.md | May: "This wasn't simply a matter of repositioning or tweaking a business model"; invest "regardless of where we are in the cycle" |
+| S32 | Investor Day 2025 transcript (Deere PDF) | T2 | 2025-12-08 (posted 12-09) | Transcript | COMPANY | transcripts/S32_Deere_Investor_Day_2025_transcript.md | May: "This wasn't simply a matter of repositioning or tweaking a business model"; invest "regardless of where we are in the cycle" |
 | S33 | Investor Day 2025 transcript (StockAnalysis) | T2 | 2025-12 | Transcript aggregator | UNKNOWN | transcripts/S33_StockAnalysis_Deere_Investor_Day_2025_transcript.md | Cross-check of S32 |
 | S31 | Business Roundtable member bio: John C. May | T2 | undated | Association website | INTERESTED (likely company-supplied) | transcripts/S31_Business_Roundtable_John_May_bio.md | CIO; president, Agricultural Solutions; president, Worldwide Ag & Turf; COO 2019; CEO Nov 2019; chairman May 2020 |
 | S25 | Directors & Boards roster entry: John C. May | T2 | 2022 | Trade publication | INDEPENDENT (bio likely company-supplied) | transcripts/S25_Directors_and_Boards_John_May_roster.md | Joined Deere 1997 after five years at KPMG Peat Marwick; CEO 2019, chairman mid-2020 |
@@ -88,7 +88,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | S07 | AP coverage of FTC settlement (+ DTN, Farm Policy News) | T2 | 2026-07-08 | AP / CBS / ABC | Sarah Raza | INDEPENDENT | Second settlement of 2026; Deere called suit baseless; NFU reaction |
 | S08 | $99M class-action settlement | T2 | 2026-04-06 | Reuters; AP | Staff | INDEPENDENT | $99M fund; 10-year digital tool access; no finding of wrongdoing |
 | S09 | Deanna Kovar interview | T2 | 2026-03-10 | DTN/Progressive Farmer | Dan Miller | INDEPENDENT (Deere exec subject) | **EDITED** — "edited for clarity and context"; $1.2B tariffs; 3 yrs double-digit decline; Precision Essentials |
-| S10 | May statements in FY26 quarterly releases | T2 | 2026-02 / 05 / 08 | DTN; Bloomberg | Hirtzer et al. | INDEPENDENT reporting COMPANY statements | "2026 represents the bottom of the current cycle"; R&D through the cycle; 275 recalled workers |
+| S10 | May statements in FY26 quarterly releases | T2 | 2026-02-19 / 02-24 / 05-21 | DTN; Bloomberg | Hirtzer et al. | INDEPENDENT reporting COMPANY statements | "2026 represents the bottom of the current cycle"; R&D through the cycle; 275 recalled workers |
 | S11 | CES 2025 second-gen autonomy | T2 | 2025-01-06 | DTN; Deere; Farms.com | Dan Miller | INDEPENDENT / COMPANY | Hindman: "No one is in the machines"; labor shortage; retrofit kits |
 | S12 | See & Spray 2024 and 2025 results | T2 | 2024-09-18; 2025-11-04 | Deere; Farms.com; CropLife | Deere | COMPANY | 59% (2024, 1M acres); ~50% (2025, 5M acres); pay-per-acre guarantee $1/$5 |
 | S13 | JD generative AI assistant | T2 | 2026-09 | InformationWeek | Staff | INDEPENDENT | Farmer Kelly Garrett quote; Hindman on AI |
@@ -97,6 +97,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | S28 | iFixit on the MOU | T2 | 2023-01-10 | iFixit | — | INTERESTED (advocate) | Repair software and payloads only dealers have |
 | S29 | National Ag Law Center on class-action settlement | T2 | 2026-04-23 | NALC | — | INDEPENDENT (academic) | Service ADVISOR; repair resources via license or subscription |
 | S30 | Zacks via Nasdaq on FTC settlement | T2 | 2026-07 | Zacks / Nasdaq | — | INDEPENDENT (equity research) | Deere to keep investing in repair tools and services |
+| S38 | FTC v. Deere court filings (complaint, amended complaint, joint motion) | T2 | 2025-01-15 / 2025-02-07 / 2026-07-08 | Court filings | INTERESTED (parties) | transcripts/S38_FTC_v_Deere_court_filings_2025.md | FTC, IL, MN sued Jan 15, 2025; AZ, MI, WI joined Feb 7, 2025; June 9, 2025 motion denied |
 | S34 | Class-action approval status | T2 | 2026-08-18 | DTN; Paul Weiss; Top Class Actions | Todd Neeley et al. | INDEPENDENT / professional | Preliminary approval May 18, 2026; final hearing Jan. 19, 2027 |
 | S35 | FTC stipulated order status | T2 | 2026-07-08 | FTC; order text; Axinn | — | INTERESTED (plaintiffs) / law firm | Force of law only when judge signs; Deere complying pending entry |
 | S15 | Kovar on the downturn | T2 | 2026-02-13 | Drovers | Tyne Morgan | INDEPENDENT (Deere exec subject) | "it's tough out there"; lowering barriers to tech |

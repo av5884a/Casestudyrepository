@@ -22,7 +22,7 @@ items:
     date_added: "2026-12-15"
   - claim: "May joined Deere in 1997 after working as a management consultant at KPMG Peat Marwick"
     document: "Main Case §2"
-    source_needed: "Resolved: Directors & Boards roster entry (S25), found by the author. Author to view live page to confirm wording."
+    source_needed: "Resolved: Directors & Boards roster entry (S25), found by the author. Wording of the quoted clause confirmed by the independent verifier's live check, 2026-12-15."
     status: verified
     date_added: "2026-12-15"
   - claim: "Q1 FY2026 R&D expense $554M vs $526M"
@@ -49,4 +49,14 @@ items:
     document: "Main Case §1"
     source_needed: "Derived from S01; arithmetic confirmed by author 2026-12-15"
     status: verified
+    date_added: "2026-12-15"
+  - claim: "In January 2025 the FTC and five states sued Deere"
+    document: "Main Case §7; Additional Sources timeline"
+    source_needed: "Resolved: court filings (S38) show FTC, Illinois and Minnesota filed Jan 15, 2025; Arizona, Michigan and Wisconsin joined by amended complaint Feb 7, 2025. Author confirmed on DTN. Corrected."
+    status: verified
+    date_added: "2026-12-15"
+  - claim: "Deere's 2026 fully autonomous battery-electric tractor target: outcome"
+    document: "Main Case §3"
+    source_needed: "Any Deere or independent report on whether the target was met"
+    status: flagged
     date_added: "2026-12-15"

@@ -11,7 +11,7 @@ Prepared by Anastasia Vepkhvadze with AI assistance (see methodology note)
 
 ### How to read this document
 
-This is the evidence file for the case. Every quotation and figure in the Main Case and the Technical Supplement should trace back to an entry here, and every entry here traces to a numbered source file in the repository's `sources/` folder (S01–S37).
+This is the evidence file for the case. Every quotation and figure in the Main Case and the Technical Supplement should trace back to an entry here, and every entry here traces to a numbered source file in the repository's `sources/` folder (S01–S38).
 
 Three labels appear throughout:
 
@@ -33,10 +33,8 @@ Three labels appear throughout:
 | S04 | Fiscal 2022 Annual Report (original LEAP targets) and 2023 proxy statement | 2023 | sec.gov/Archives/edgar/data/315189/000110465923002981/tm2223704d3_ars.pdf | The 2026 targets Deere set in 2022, including 50% highly engaged acres and a fully autonomous battery-electric tractor |
 | S05 | Form 10-Q, first quarter fiscal 2026 | 2026-02 | s22.q4cdn.com/…/Deere-Company-Q1-2026-10-Q.pdf | R&D expense line ($554M vs. $526M; column reading confirmed by the author) |
 | S12 | See & Spray results releases (2024 and 2025) | 2024-09-18; 2025-11-04 | deere.com/en/news/all-news/see-spray-herbicide-savings; deere.com/en/news/all-news/see-spray-technology-across-5-million-acres | Herbicide savings, acreage, the pay-per-acre Application Savings Guarantee |
-| S32 | Investor Day 2025 transcript (Deere PDF) | 2025-12-09 | s22.q4cdn.com/253594569/files/doc_downloads/2025/12/09/John-Deere-NYSE-Investor-Day-Transcript.pdf | May's own spoken words on Smart Industrial and investing through the cycle |
+| S32 | Investor Day 2025 transcript (Deere PDF) | 2025-12-08 (posted 12-09) | s22.q4cdn.com/253594569/files/doc_downloads/2025/12/09/John-Deere-NYSE-Investor-Day-Transcript.pdf | May's own spoken words on Smart Industrial and investing through the cycle |
 | S33 | Investor Day 2025 transcript (StockAnalysis copy; **preparer unknown**) | 2025-12 | stockanalysis.com/stocks/de/transcripts/424411-investor-day-2025 | Cross-check of S32 wording |
-| S34 | Class-action approval status (DTN; Paul Weiss; Top Class Actions) | 2026-08-18 to 2026-10-06 | dtnpf.com/…/2026/08/18/court-sets-january-2027-hearing-date | Preliminary approval; Jan. 19, 2027 final approval hearing |
-| S35 | FTC stipulated order status (FTC; order text; Axinn) | 2026-07-08/14 | ftc.gov; ag.state.mn.us/…/50017_JohnDeere_Order.pdf | Order not yet in force; Deere complying pending entry |
 | S36 | 2024 Business Impact Report | 2025 | deere.com/sustainabilityreport | Fiscal 2024 adoption metrics for comparison |
 | S37 | Form 10-K excerpts (FY2022, FY2023, FY2025) | 2022–2025 | sec.gov/Archives/edgar/data/315189/… | Smart Industrial focus areas; segment definitions; bundled technology revenue |
 | S31 | Business Roundtable member biography of John C. May | undated | businessroundtable.org/members/john-c.-may | May's roles before CEO, including chief information officer and president of agricultural solutions |
@@ -49,7 +47,10 @@ Three labels appear throughout:
 
 | ID | Source | Date | URL | What it contributes |
 |---|---|---|---|---|
-| S06 | FTC press release and case page, *FTC v. Deere & Co.*, No. 3:25-cv-50017 (N.D. Ill.); Wisconsin DOJ release | 2026-07-08 | ftc.gov/news-events/news/press-releases/2026/07/ftc-states-secure-settlement-deere-company-advancing-farmers-right-repair | Terms of the 10-year right-to-repair order; the government's allegations (interested: the FTC was the plaintiff) |
+| S06 | FTC press release and case page, *FTC v. Deere & Co.*, No. 3:25-cv-50017 (N.D. Ill.); Wisconsin DOJ release | 2026-07-08 | ftc.gov/news-events/news/press-releases/2026/07/ftc-states-secure-settlement-deere-company-advancing-farmers-right-repair | Terms of the proposed 10-year right-to-repair order; the government's allegations (interested: the FTC was the plaintiff) |
+| S34 | Class-action approval status (DTN; Paul Weiss; Top Class Actions) | 2026-08-18 to 2026-10-06 | dtnpf.com/…/2026/08/18/court-sets-january-2027-hearing-date | Preliminary approval; Jan. 19, 2027 final approval hearing |
+| S35 | FTC stipulated order status (FTC; order text; Axinn) | 2026-07-08/14 | ftc.gov; ag.state.mn.us/…/50017_JohnDeere_Order.pdf | Order not yet in force; Deere complying pending entry |
+| S38 | Court filings, *FTC v. Deere* (complaint, amended complaint, joint motion) | 2025-01-15; 2025-02-07; 2026-07-08 | ftc.gov/system/files/ftc_gov/pdf/dkt_44_-_redacted_public_amended_complaint.pdf | Who sued and when; June 9, 2025 ruling |
 
 ### 1.3 Independent news coverage
 
@@ -58,7 +59,7 @@ Three labels appear throughout:
 | S07 | Associated Press (via CBS, ABC, Las Vegas Sun); DTN; Farm Policy News | 2026-07-08 | abcnews.com/US/wireStory/john-deere-owners-repair-equipment-new-ftc-settlement-134599694 | Settlement context, Deere's position, farm-group reaction |
 | S08 | Reuters and AP on the $99 million class-action settlement; Farm Policy News | 2026-04-06/07 | finance.yahoo.com/news/deere-settles-us-repair-lawsuit-020102261.html | The first 2026 repair settlement; Deere's "no finding of wrongdoing" statement |
 | S09 | DTN/Progressive Farmer interview with Deanna Kovar (**edited**) | 2026-03-10 | dtnpf.com/…/2026/03/10/deeres-worldwide-ag-president-deanna | Tariff costs, three years of double-digit declines, Precision Essentials bundle, alternative parts |
-| S10 | John May's quarterly statements as reported by DTN and Bloomberg | 2026-02-24; 2026-05-21; 2026-08 | dtnpf.com/…/2026/02/24/deere-expects-2026-better-cnh-says; farmfutures.pl.barchart.com/mobile/news/story/2066273 | May's own words through the downturn year |
+| S10 | John May's quarterly statements as reported by DTN and Bloomberg | 2026-02-19; 2026-02-24; 2026-05-21 | dtnpf.com/…/2026/02/24/deere-expects-2026-better-cnh-says; farmfutures.pl.barchart.com/mobile/news/story/2066273 | May's own words through the downturn year |
 | S11 | DTN, Deere and Farms.com on second-generation autonomy at CES 2025 | 2025-01-06/07 | dtnpf.com/…/2025/01/07/deere-reveals-newest-autonomous-ces | CTO Jahmy Hindman on full autonomy and labor shortages |
 | S13 | InformationWeek on the JD generative AI assistant | 2026-09 | informationweek.com/data-management/john-deere-harvests-data-insights-with-new-ai-technology | A farmer's view of data value; Hindman on AI |
 | S14 | AgNavigator interview with Matt Percy, VP of technology commercialization | 2026-12-01 | agnavigator.com/Article/2026/12/01/… | 2026 innovation recap; precision upgrades for older machines |
@@ -85,7 +86,7 @@ Three labels appear throughout:
 |---|---|---|---|---|
 | S19 | NBIM *In Good Company* podcast: Nicolai Tangen interviews John May | 2026-09-02 | nbim.no/en/news-and-insights/podcast/2026/john-deere-ceo-farmings-future-autonomous-tractors-and-ai-in-the-field | Audio and video only; no transcript captured. Listed for completeness. **No quotation from this episode appears anywhere in the case.** |
 
-**Voice count.** Of the 37 sources, 12 are Deere itself (S01–S05, S12, S18, S24, S26, S32, S36, S37), plus one copy of a Deere transcript (S33). Another 5 are independent outlets reporting on Deere executives (S09, S10, S11, S14, S15), and their quotations are Deere's voice. Opposing or outside voices come from the FTC and state attorneys general (S06), wire services and farm groups (S07, S08), a farmer (S13), a governance trade publication (S25), a CEO association (S31, likely company-supplied), a right-to-repair advocate (S28), a legal research center (S29), NPR (S27), and analysts and consultancies (S16, S17, S20–S22, S30). The case has to work to give these outside voices real weight, because Deere's own voice dominates the technology results.
+**Voice count.** Of the 38 sources, 12 are Deere's own (S01–S05, S12, S18, S24, S26, S32, S36, S37; S33 is a copy of S32). Five more are outlets quoting Deere executives (S09–S11, S14, S15), and two biographies are likely company-supplied (S25, S31). Outside voices: the FTC, states and court filings (S06, S35, S38), wire services and farm groups (S07, S08), a farmer (S13, which also quotes Deere's CTO), an advocate (S28), a legal research center (S29), NPR (S27), settlement coverage (S34), and analysts and consultancies (S16, S17, S20–S22, S30). The independent verifier counted about 62% of Main Case quotations as Deere voices.
 
 ---
 
@@ -132,7 +133,7 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 
 ### Theme C: Technology results and new business models
 
-> "The AI-powered weed-sensing technology demonstrated an average herbicide savings of 59%** on corn, soybean and cotton fields across the U.S."
+> "The AI-powered weed-sensing technology demonstrated an average herbicide savings of 59% on corn, soybean and cotton fields across the U.S."
 > — Deere See & Spray release, Sept. 18, 2024 (S12, verbatim, company; Deere's estimate)
 
 > "In 2025, John Deere customers reduced non-residual herbicide use by an average of nearly 50%—saving nearly 31 million gallons of herbicide mix"
@@ -162,7 +163,7 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 > — **Jahmy Hindman**, CES 2025 (S11, verbatim)
 
 > "will be able to do every job a tractor does on the farm, fall tillage, spring tillage, planting and grain cart operations"
-> — **Willy Pell**, Blue River Technology (Deere subsidiary), CES 2025, as reported by DTN (S11, verbatim fragment)
+> — **Willy Pell**, Blue River Technology (acquired by Deere in 2017), CES 2025, as reported by DTN (S11, verbatim fragment)
 
 ### Theme E: Right to repair
 
@@ -230,10 +231,10 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 | D6 | Fiscal 2027 net income outlook | $4.50–5.25B | Issued 2026-11-25 | S01 | Company | Includes a $0.25–0.40B one-time pension charge |
 | D7 | Tenna acquisition | $439M, net of cash | Fiscal 2026 | S01 (via Benzinga) | Company / press | Construction-technology company |
 | D8 | Production & Precision Ag sales decline | −17% | Fiscal 2025 | S20 | Independent | Consensus (Apr. 1, 2026) expected a further −6% to $16.2B in 2026 |
-| D9 | Consecutive years of double-digit declines in PPA | 3 | 2024–2026 | S09 | Edited interview | Kovar's statement |
+| D9 | Consecutive years of double-digit declines in PPA | 3 ("has seen three years in a row") | As stated Mar. 10, 2026; years not specified | S09 | Edited interview | Fiscal 2026 PPA fell 9% (D5a), not double-digit |
 | D10 | Tariff expense | ~$1.2B, three times 2025 | 2026 | S09 | Edited interview | Kovar's statement |
 | D11 | Recalled factory workers | ~275 | Callbacks since the start of 2026, as of Feb. 19, 2026 | S10 | Independent (Bloomberg) | Iowa factories |
-| D12 | R&D expense, Q1 | $554M vs. $526M | Q1 fiscal 2026 vs. Q1 fiscal 2025 | S05 | Company (filing) | Column reading to confirm |
+| D12 | R&D expense, Q1 | $554M vs. $526M | Q1 fiscal 2026 vs. Q1 fiscal 2025 | S05 | Company (filing) | Column reading confirmed by the author |
 | D13 | Connected machines | ~1 million | 2025 | S02, S03 | Company | |
 | D14 | Engaged acres (Operations Center) | ~500 million | 2025 | S02, S03 | Company | Goal: 600M by 2030 |
 | D15 | Highly engaged acres | 147 million | 2025 | S03 | Company | ≈29% of engaged acres (derived) |
@@ -242,7 +243,7 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 | D18 | 2030 financial aspirations | 20% operating return on sales; 45% operating return on assets; 10% net sales CAGR | Set Dec 2025 | S02 | Company | Equipment operations, mid-cycle |
 | D19 | See & Spray acreage and savings | >1M acres; 59% average herbicide savings | 2024 season | S12 | Company estimate | |
 | D20 | See & Spray acreage and savings | >5M acres; nearly 50% less non-residual herbicide; ~31M gallons of mix saved | 2025 season | S12 | Company estimate | The podcast summary's "60%" (S19) is not used |
-| D21 | See & Spray pricing (Application Savings Guarantee) | $1 per fallow acre; $5 per in-crop acre | 2025 | S12 | Company | Farmer pays only for acres the system leaves unsprayed |
+| D21 | See & Spray pricing (Application Savings Guarantee) | $1 per fallow acre; $5 per in-crop acre | 2025 | S12 | Company | Deere says cost is aligned with the acres left unsprayed |
 | D22 | Class-action settlement | $99 million fund; 10-year access to digital repair tools | Apr. 6, 2026 | S08, S34 | Independent | Proposed; preliminary approval May 18, 2026; final approval hearing Jan. 19, 2027; not final as of Dec. 15, 2026; no finding of wrongdoing |
 | D23 | FTC settlement | 10-year order; dealer-equivalent repair resources for farmers and independent shops | July 8, 2026 | S06, S35 | Interested (plaintiff) | Proposed stipulated order; force of law only once the judge approves and signs it; Deere agreed to comply pending entry; FTC vote 2-0; 5 states |
 | D24 | Farmer technology adoption | 74% of U.S. farmers use ≥1 technology (vs. 46% in Europe, 53% in Brazil) | 2024 survey | S16 | Interested (consultancy) | |
@@ -252,7 +253,7 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 | D28 | Parts price reductions | Almost 190,000 parts | 12 months to Mar 2026 | S09 | Edited interview | Kovar's statement |
 | D29 | Employees | More than 75,000 in 30-plus countries | 2026 | S18 | Company | Official biography of John May |
 
-**Derived figure, shown with its work (D15/D16).** Deere's 2025 Business Impact Report shows 147 million highly engaged acres out of "nearly 500M" engaged acres. 147 ÷ 500 ≈ 29%. The fiscal 2022 Annual Report set a 2026 target of "500 million engaged acres with 50% highly engaged." On these figures, Deere met the engaged-acres target but was about 21 percentage points short on highly engaged acres a year before the deadline. Deere's 2025 Investor Day restated the goal as "600 million engaged acres with 50% highly engaged" by 2030. That moves the deadline for the 50% share from 2026 to 2030; Deere did not describe it that way in the captured material.
+**Derived figure, shown with its work (D15/D16).** Deere's 2025 Business Impact Report shows 147 million highly engaged acres out of "nearly 500M" engaged acres. 147 ÷ 500 ≈ 29%. The fiscal 2022 Annual Report set a 2026 target of "500 million engaged acres with 50% highly engaged." On these figures, Deere essentially reached the engaged-acres target but was about 21 percentage points short on highly engaged acres a year before the deadline. Deere's 2025 Investor Day restated the goal as "600 million engaged acres with 50% highly engaged" by 2030. That moves the deadline for the 50% share from 2026 to 2030; Deere did not describe it that way in the captured material.
 
 ---
 
@@ -260,49 +261,49 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 
 | Date | Event | Source |
 |---|---|---|
-| 1997 | John May joins Deere after five years as a management consultant at KPMG Peat Marwick | S25 (Directors & Boards); consistent with S23 |
-| Sept 2017 | Deere acquires Blue River Technology (Sunnyvale, Calif.; computer vision and machine learning) for ~$284M net of cash plus $21M escrow | S24 (SEC 10-K); consistent with S23's $305M |
+| 1997 | John May joins Deere after five years as a management consultant at KPMG Peat Marwick | S25 |
+| Sept 2017 | Deere acquires Blue River Technology for ~$284M net of cash plus $21M escrow | S24 |
 | 2019 | May named president and chief operating officer | S31 |
 | Nov 2019 | May becomes CEO of Deere & Company | S18 |
 | 2020 | Deere launches its Smart Industrial strategy | S02 |
 | 2021 | See & Spray launched | S12 |
 | Jan 2022 | Deere reveals an autonomous 8R tractor at CES | S11 |
-| Jan 8, 2023 | Deere and the American Farm Bureau Federation sign a right-to-repair memorandum of understanding | S27 |
 | 2022 | Farmers file a class-action right-to-repair lawsuit | S08 |
 | Fiscal 2022 | Deere publishes LEAP Ambitions targets for 2026 and 2030 | S04 |
-| Jan 5, 2023 | May gives a keynote at CES | S23 |
-| Sept 18, 2024 | Deere reports See & Spray used on >1M acres with 59% average herbicide savings | S12 |
+| Jan 2023 | Deere and the American Farm Bureau Federation announce a repair memorandum of understanding (NPR, Jan. 10) | S27 |
+| Sept 18, 2024 | See & Spray: >1M acres, 59% average herbicide savings | S12 |
 | Jan 6, 2025 | Second-generation autonomy kit unveiled at CES 2025 | S11 |
-| Jan 15, 2025 | FTC and five states sue Deere over repair restrictions | S06, S07 |
-| June 2025 | Federal judge denies Deere's attempt to get an early win against the FTC suit | S08 |
+| Jan 15, 2025 | FTC, Illinois and Minnesota sue Deere over repair restrictions | S38 |
+| Feb 7, 2025 | Amended complaint adds Arizona, Michigan and Wisconsin | S38 |
+| June 9, 2025 | Court denies Deere's motion for judgment on the pleadings | S38 |
 | Fiscal 2025 | Production & Precision Ag sales fall about 17% | S20 |
-| Nov 4, 2025 | See & Spray: >5M acres, nearly 50% herbicide reduction; Application Savings Guarantee launched for 2025 | S12 |
-| Dec 8, 2025 | Investor Day: refined LEAP Ambitions to 2030 | S02 |
+| Nov 4, 2025 | See & Spray: >5M acres, nearly 50% herbicide reduction; Application Savings Guarantee | S12 |
+| Dec 8, 2025 | Investor Day: refined LEAP Ambitions to 2030 | S02, S32 |
 | Feb 19, 2026 | Q1 fiscal 2026: Deere raises its profit outlook; May calls 2026 "the bottom of the current cycle" | S10 |
-| Feb 24, 2026 | Q1 fiscal 2026: May cites "sustained investment in research and development throughout the cycle" | S10 |
-| Mar 10, 2026 | Kovar interview: $1.2B tariff expense; third straight year of double-digit PPA declines | S09 |
-| Apr 6, 2026 | $99M class-action right-to-repair settlement filed (proposed) | S08 |
-| May 18, 2026 | Court grants preliminary approval of the class-action settlement | S34 |
+| Feb 24, 2026 | DTN reports May's "sustained investment in research and development throughout the cycle" | S10 |
+| Mar 10, 2026 | Kovar interview: $1.2B tariff expense; PPA "has seen three years" of double-digit declines | S09 |
+| Apr 6, 2026 | $99M class-action settlement filed (proposed) | S08 |
 | May 1, 2026 | Brent Norwood becomes CFO | S18 |
+| May 18, 2026 | Court grants preliminary approval of the class-action settlement | S34 |
 | May 21, 2026 | Q2 fiscal 2026: "While our customers face ongoing challenges…" | S10 |
-| July 8, 2026 | FTC and states file a proposed 10-year stipulated order opening repair tools to farmers and independent shops; Deere agrees to comply pending court entry | S06, S07, S35 |
-| Jan 19, 2027 (scheduled) | Final approval hearing for the class-action settlement | S34 |
-
+| July 8, 2026 | FTC and states file a proposed 10-year stipulated order; Deere agrees to comply pending court entry | S06, S35 |
 | Sept 2, 2026 | May interviewed on NBIM's *In Good Company* podcast | S19 |
 | Sept 2026 | Deere launches JD, a generative AI assistant in Operations Center | S13 |
 | Sept 2026 | McKinsey survey: farmers "becoming more selective in their spending" | S16 |
-| Nov 25, 2026 | Fiscal 2026 results: net income $4.86B; Q4 PPA sales −15%; fiscal 2027 outlook issued | S01 |
+| Nov 25, 2026 | Fiscal 2026 results: net income $4.86B; full-year PPA sales −9%; fiscal 2027 outlook | S01 |
 | Dec 1, 2026 | Matt Percy interview recaps Deere's 2026 innovation | S14 |
+| Jan 19, 2027 (scheduled) | Final approval hearing for the class-action settlement | S34 |
 
 ---
 
 ## 5. Gaps and cautions for the author
 
-1. **No first-person interview with John May could be quoted.** His voice comes mainly from written statements in earnings releases, which are prepared corporate text. The Investor Day transcript (S32, cross-checked against S33) adds his spoken remarks to investors, which are still a prepared company presentation, not an interview. The NBIM podcast (S19) could supply real interview quotes if the author listens and transcribes the passages with timestamps.
+1. **No first-person interview with May.** His voice comes from earnings statements and the Investor Day presentation (S32, cross-checked against S33). The NBIM podcast (S19) could add interview quotes if transcribed.
 2. **Technology results are Deere's own numbers.** See & Spray savings and engaged-acre counts are company-reported. No independent field study was captured, although the 2025 release mentions research by Beck's Hybrids.
-3. **Items still needing confirmation:** the 10% services-revenue postponement (S22, truncated and unattributed) and May's 2017 quotation (S23, outlet unknown). Now confirmed: the Blue River acquisition (S24), May's 1997 start (S25) and the R&D column reading (S05, checked by the author).
+3. **Still unconfirmed:** the 10% services-revenue postponement (S22, truncated and unattributed).
 4. **Edited interview.** Kovar's DTN quotations (S09) are edited. If used, the Main Case should paraphrase them or label them as from an edited interview.
 5. **Market-size estimates disagree** by roughly $50B because of differing scope (S17). Use a range with attribution.
+6. **Autonomy target outcome unknown.** Deere's 2026 goal of a fully autonomous battery-electric tractor (S04) appears in the Main Case, but no captured source says whether it was met.
 
 ---
 
