@@ -24,6 +24,8 @@ Captured by Claude (AI) through web search on 2026-12-15. Text under "Verbatim e
 - "– 1 million unique, active, monthly, digital users***"
 - Footnote (marketscreener reproduction): "* Engaged acres is one of the foundational measures of customers' use of John Deere Operations Center™ (our online farm management system). It reflects the number of unique acres with at least one operation pass documented in the past 12 months."
 
+- Footnote (Deere LEAP PDF, captured 2026-12-15 while drafting the Technical Supplement): "** Highly engaged acres include documentation of multiple production steps and the use of digital tools to complete multiple, value-creating activities over a  12-month period."
+
 ### Verbatim excerpts — Quartr event summary
 - "Smart Industrial strategy, launched in 2020, has transformed the business into a technology-driven leader focused on intelligent, connected machines and solutions for agriculture, construction, and forestry."
 - "Over 1 million machines are now connected, and the Operations Center covers 500 million engaged acres, with a goal to reach 600 million acres and 1 million unique digital users by 2030."

@@ -11,7 +11,7 @@ Prepared by Anastasia Vepkhvadze with AI assistance (see methodology note)
 
 ### How to read this document
 
-This is the evidence file for the case. Every quotation and figure in the Main Case and the Technical Supplement should trace back to an entry here, and every entry here traces to a numbered source file in the repository's `sources/` folder (S01–S35).
+This is the evidence file for the case. Every quotation and figure in the Main Case and the Technical Supplement should trace back to an entry here, and every entry here traces to a numbered source file in the repository's `sources/` folder (S01–S37).
 
 Three labels appear throughout:
 
@@ -37,6 +37,8 @@ Three labels appear throughout:
 | S33 | Investor Day 2025 transcript (StockAnalysis copy; **preparer unknown**) | 2025-12 | stockanalysis.com/stocks/de/transcripts/424411-investor-day-2025 | Cross-check of S32 wording |
 | S34 | Class-action approval status (DTN; Paul Weiss; Top Class Actions) | 2026-08-18 to 2026-10-06 | dtnpf.com/…/2026/08/18/court-sets-january-2027-hearing-date | Preliminary approval; Jan. 19, 2027 final approval hearing |
 | S35 | FTC stipulated order status (FTC; order text; Axinn) | 2026-07-08/14 | ftc.gov; ag.state.mn.us/…/50017_JohnDeere_Order.pdf | Order not yet in force; Deere complying pending entry |
+| S36 | 2024 Business Impact Report | 2025 | deere.com/sustainabilityreport | Fiscal 2024 adoption metrics for comparison |
+| S37 | Form 10-K excerpts (FY2022, FY2023, FY2025) | 2022–2025 | sec.gov/Archives/edgar/data/315189/… | Smart Industrial focus areas; segment definitions; bundled technology revenue |
 | S31 | Business Roundtable member biography of John C. May | undated | businessroundtable.org/members/john-c.-may | May's roles before CEO, including chief information officer and president of agricultural solutions |
 | S25 | Directors & Boards roster entry for John C. May | 2022 | directorsandboards.com/roster_individual/john-c-may | May's 1997 start at Deere after KPMG; earlier roles |
 | S26 | Form 10-K, fiscal 2025: business segments and products | 2025-11 | s22.q4cdn.com/253594569/files/doc_financials/2025/ar/2025-Deere-Company-Annual-Report.pdf | What the PPA segment makes |
@@ -83,7 +85,7 @@ Three labels appear throughout:
 |---|---|---|---|---|
 | S19 | NBIM *In Good Company* podcast: Nicolai Tangen interviews John May | 2026-09-02 | nbim.no/en/news-and-insights/podcast/2026/john-deere-ceo-farmings-future-autonomous-tractors-and-ai-in-the-field | Audio and video only; no transcript captured. Listed for completeness. **No quotation from this episode appears anywhere in the case.** |
 
-**Voice count.** Of the 35 sources, 10 are Deere itself (S01–S05, S12, S18, S24, S26, S32), plus one copy of a Deere transcript (S33). Another 5 are independent outlets reporting on Deere executives (S09, S10, S11, S14, S15), and their quotations are Deere's voice. Opposing or outside voices come from the FTC and state attorneys general (S06), wire services and farm groups (S07, S08), a farmer (S13), a governance trade publication (S25), a CEO association (S31, likely company-supplied), a right-to-repair advocate (S28), a legal research center (S29), NPR (S27), and analysts and consultancies (S16, S17, S20–S22, S30). The case has to work to give these outside voices real weight, because Deere's own voice dominates the technology results.
+**Voice count.** Of the 37 sources, 12 are Deere itself (S01–S05, S12, S18, S24, S26, S32, S36, S37), plus one copy of a Deere transcript (S33). Another 5 are independent outlets reporting on Deere executives (S09, S10, S11, S14, S15), and their quotations are Deere's voice. Opposing or outside voices come from the FTC and state attorneys general (S06), wire services and farm groups (S07, S08), a farmer (S13), a governance trade publication (S25), a CEO association (S31, likely company-supplied), a right-to-repair advocate (S28), a legal research center (S29), NPR (S27), and analysts and consultancies (S16, S17, S20–S22, S30). The case has to work to give these outside voices real weight, because Deere's own voice dominates the technology results.
 
 ---
 
@@ -237,6 +239,8 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 | D3 | Production & Precision Ag Q4 net sales | $4.018B, down 15% | Q4 fiscal 2026 | S01 | Company | Q4 operating profit $406M, down 33%; margin 10.1% |
 | D4 | Construction & Forestry Q4 net sales | $3.793B, up 12% | Q4 fiscal 2026 | S01 | Company | Diversification offsetting large ag |
 | D5 | Small Ag & Turf Q4 net sales | $2.703B, up 10% | Q4 fiscal 2026 | S01 | Company | |
+| D30 | Adoption, fiscal 2024 | 455M engaged acres; 125M highly engaged (~27.5%, derived); 775K connected machines | Fiscal 2024 | S36 | Company | Compare D13–D15 for fiscal 2025 |
+| D31 | Definition of highly engaged acres | "documentation of multiple production steps and the use of digital tools to complete multiple, value-creating activities over a 12-month period" | 2025 | S02 | Company | Engaged acres need only one documented pass |
 | D5a | Full-year segment net sales | PPA $15.682B (−9%); Small Ag & Turf $11.739B (+15%); Construction & Forestry $13.871B (+22%) | Fiscal 2026 vs. 2025 | S01 | Company | Sum equals $41.292B equipment net sales. Revenue growth came from outside large agriculture. PPA's actual $15.7B came in below the $16.2B consensus S&P reported on Apr. 1, 2026 (S20) |
 | D6 | Fiscal 2027 net income outlook | $4.50–5.25B | Issued 2026-11-25 | S01 | Company | Includes a $0.25–0.40B one-time pension charge |
 | D7 | Tenna acquisition | $439M, net of cash | Fiscal 2026 | S01 (via Benzinga) | Company / press | Construction-technology company |
@@ -250,7 +254,7 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 | D15 | Highly engaged acres | 147 million | 2025 | S03 | Company | ≈29% of engaged acres (derived) |
 | D16 | Original 2026 target for highly engaged acres | 50% of 500M | Set in fiscal 2022 | S04 | Company | Gap vs. D15 is a derived comparison |
 | D17 | Monthly unique digital users | 409,000 | 2025 | S03 | Company | Goal: 1 million by 2030 (S02) |
-| D18 | 2030 financial aspirations | 20% operating return on sales; 10% net sales CAGR | Set Dec 2025 | S02 | Company | Equipment operations, mid-cycle |
+| D18 | 2030 financial aspirations | 20% operating return on sales; 45% operating return on assets; 10% net sales CAGR | Set Dec 2025 | S02 | Company | Equipment operations, mid-cycle |
 | D19 | See & Spray acreage and savings | >1M acres; 59% average herbicide savings | 2024 season | S12 | Company estimate | |
 | D20 | See & Spray acreage and savings | >5M acres; nearly 50% less non-residual herbicide; ~31M gallons of mix saved | 2025 season | S12 | Company estimate | The podcast summary's "60%" (S19) is not used |
 | D21 | See & Spray pricing (Application Savings Guarantee) | $1 per fallow acre; $5 per in-crop acre | 2025 | S12 | Company | Farmer pays only for acres the system leaves unsprayed |
@@ -258,7 +262,7 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 | D23 | FTC settlement | 10-year order; dealer-equivalent repair resources for farmers and independent shops | July 8, 2026 | S06, S35 | Interested (plaintiff) | Proposed stipulated order; force of law only once the judge approves and signs it; Deere agreed to comply pending entry; FTC vote 2-0; 5 states |
 | D24 | Farmer technology adoption | 74% of U.S. farmers use ≥1 technology (vs. 46% in Europe, 53% in Brazil) | 2024 survey | S16 | Interested (consultancy) | |
 | D25 | Digital agronomy adoption, global | 24% | 2026 survey | S16 | Interested | 61% in Australia/New Zealand |
-| D26 | Global agricultural equipment market size | ~$133B to ~$184B | 2026 | S17 | Interested (report vendors) | Scopes differ; show as a range |
+| D26 | Global agricultural equipment market size | ~$133B (MarketsandMarkets: $133.48B) to ~$184B (Grand View: $183.9B) | 2026 | S17 | Interested (report vendors) | Scopes differ; show as a range. Grand View: Asia Pacific largest region, 35.4% of 2026 revenue |
 | D27 | Valuation | ~28.5× guided 2026 EPS | 2025–26 | S22 | Unknown | Unattributed summary |
 | D28 | Parts price reductions | Almost 190,000 parts | 12 months to Mar 2026 | S09 | Edited interview | Kovar's statement |
 | D29 | Employees | More than 75,000 in 30-plus countries | 2026 | S18 | Company | Official biography of John May |

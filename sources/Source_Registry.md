@@ -13,9 +13,9 @@ Central registry of all source materials for the case study, with quality tier c
 | Tier | Count | Description |
 |------|-------|-------------|
 | T1 — Primary | 0 | Full-text source in `sources/` folder |
-| T2 — Partial | 34 | Partial text, search-derived, or paywalled |
+| T2 — Partial | 36 | Partial text, search-derived, or paywalled |
 | T3 — Referenced | 1 | Cited but not in repo; unverified |
-| **Total** | **35** | |
+| **Total** | **37** | |
 
 > **Honest note on tiers (2026-12-15):** every source was captured through AI web search or an AI fetch tool, which returns extracts rather than full documents. That is why nothing is T1. Verbatim excerpts are marked as such in each file; AI-written summaries are marked "paraphrase only." Before submission, the author should open the live URL for any quote or number the Main Case relies on.
 
@@ -73,6 +73,8 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | S03 | 2025 Business Impact Report | T2 | 2026 | Annual impact report | COMPANY | financial/S03_Deere_2025_Business_Impact_Report.md | $45.68B; ~500M engaged acres; 147M highly engaged; 409K monthly digital users |
 | S04 | FY2022 Annual Report — original LEAP targets; 2023 proxy | T2 | 2023 | SEC filings | COMPANY | financial/S04_Deere_FY2022_Annual_Report_original_LEAP_targets.md | 2026 targets: 500M engaged acres, 50% highly engaged, autonomous battery-electric tractor |
 | S26 | FY2025 Form 10-K — segments and products | T2 | 2025-11 | SEC filing | COMPANY | financial/S26_Deere_FY2025_10-K_segment_products.md | PPA products: 4WD/track and row crop tractors, harvesters, cotton and sugarcane equipment, tillage/seeding/application/crop care |
+| S36 | 2024 Business Impact Report | T2 | 2025 | Annual impact report | COMPANY | financial/S36_Deere_2024_Business_Impact_Report.md | 455M engaged; 125M highly engaged; 775K connected machines |
+| S37 | 10-K excerpts FY2022/2023/2025 | T2 | 2022–2025 | SEC filings | COMPANY | financial/S37_Deere_10-K_excerpts_strategy_and_revenue.md | Production systems; tech stack layers; segment definitions; bundled technology revenue |
 | S24 | FY2017 Form 10-K — Note 4, Blue River acquisition | T2 | 2017-12-18 | SEC filing | COMPANY | financial/S24_Deere_FY2017_10-K_Blue_River_acquisition.md | Acquired Sept 2017; ~$284M net of cash + $21M escrow; computer vision and machine learning |
 | S05 | Q1 FY2026 Form 10-Q — R&D line | T2 | 2026-02 | SEC filing | COMPANY | financial/S05_Deere_Q1_FY2026_10-Q_R&D.md | R&D $554M vs $526M (column reading confirmed by author 2026-12-15) |
 
