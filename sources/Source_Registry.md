@@ -90,7 +90,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | S14 | Matt Percy interview | T2 | 2026-12-01 | AgNavigator | Ryan Daily | INDEPENDENT (Deere exec subject) | Precision upgrades; CES 2026 automation; ex-Microsoft |
 | S27 | NPR on Deere–AFBF repair MOU | T2 | 2023-01-10 | NPR | Staff | INDEPENDENT | "after years of pressure from farmers and right-to-repair advocates" |
 | S28 | iFixit on the MOU | T2 | 2023-01-10 | iFixit | — | INTERESTED (advocate) | Repair software and payloads only dealers have |
-| S29 | National Ag Law Center on class-action settlement | T2 | 2026 | NALC | — | INDEPENDENT (academic) | Service ADVISOR; repair resources via license or subscription |
+| S29 | National Ag Law Center on class-action settlement | T2 | 2026-04-23 | NALC | — | INDEPENDENT (academic) | Service ADVISOR; repair resources via license or subscription |
 | S30 | Zacks via Nasdaq on FTC settlement | T2 | 2026-07 | Zacks / Nasdaq | — | INDEPENDENT (equity research) | Deere to keep investing in repair tools and services |
 | S15 | Kovar on the downturn | T2 | 2026-02-13 | Drovers | Tyne Morgan | INDEPENDENT (Deere exec subject) | "it's tough out there"; lowering barriers to tech |
 | S23 | Profile: "John May and the tractor that learned to see" | T2 | 2026-08-20 | YesPress | — | UNKNOWN (outlet not established) | Joined Deere 1997 after KPMG; Blue River $305M (2017); May's 2017 ML quote; CES 2023 keynote — confirm before use |

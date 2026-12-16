@@ -58,7 +58,7 @@ Three labels appear throughout:
 | S15 | Drovers: "Exclusive: In the Eye of the Cycle, John Deere Charts a Path Through Ag's Slump" (Kovar), by Tyne Morgan | 2026-02-13 | drovers.com/news/industry/exclusive-eye-cycle-john-deere-charts-path-through-ags-slump | Kovar on the downturn and lowering technology's cost |
 | S27 | NPR on the Deere–Farm Bureau repair memorandum | 2023-01-10 | npr.org/2023/01/10/1147934682 | Years of pressure before the lawsuits |
 | S28 | iFixit on the memorandum (**advocate**) | 2023-01-10 | ifixit.com/News/70877 | Repair software held by dealers |
-| S29 | National Agricultural Law Center on the class-action settlement | 2026 | nationalaglawcenter.org/john-deere-agrees-to-settle-antitrust-lawsuit | Service ADVISOR; repair tools sold by license or subscription |
+| S29 | National Agricultural Law Center on the class-action settlement | 2026-04-23 | nationalaglawcenter.org/john-deere-agrees-to-settle-antitrust-lawsuit | Service ADVISOR; repair tools sold by license or subscription |
 | S23 | YesPress profile of John May (**outlet unknown**) | 2026-08-20 | yespress.io/john-may | May's background; Blue River acquisition (to be confirmed) |
 
 ### 1.4 Industry and analyst sources
@@ -187,10 +187,10 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 > — iFixit, Jan. 10, 2023 (S28, verbatim, interested: right-to-repair advocate and parts seller)
 
 > "Modern Deere equipment relies heavily on software and onboard computers. The ADVISOR is necessary to interface with those systems and diagnose malfunctions to begin the repair process."
-> — National Agricultural Law Center, 2026 (S29, verbatim, independent)
+> — National Agricultural Law Center, Apr. 23, 2026 (S29, verbatim, independent)
 
 > "These resources will be offered through a license or subscription model, though the exact structure is still unclear."
-> — National Agricultural Law Center, on the class-action settlement, 2026 (S29, verbatim, independent)
+> — National Agricultural Law Center, on the class-action settlement, Apr. 23, 2026 (S29, verbatim, independent)
 
 > "Deere plans to keep investing in tools, technology and services to expand customer repair options."
 > — Zacks Investment Research via Nasdaq, July 2026 (S30, verbatim, independent)

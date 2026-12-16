@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Publisher | National Agricultural Law Center (University of Arkansas System Division of Agriculture) |
-| Date | 2026 (after the April 6, 2026 class-action settlement; exact day to confirm) |
+| Date | 2026-04-23 (confirmed by the author on the live page, 2026-12-15) |
 | URL | https://nationalaglawcenter.org/john-deere-agrees-to-settle-antitrust-lawsuit/ |
 | Accessed | 2026-12-15 |
 | Tier | T2 (search extract) |
