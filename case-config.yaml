@@ -23,17 +23,17 @@
 # -----------------------------------------------------------------------------
 case:
   # Full company name as it appears in formal documents
-  company_name: "Company Name"           # e.g., "CompanyXYZ, Inc."
+  company_name: "Deere & Company"           # e.g., "CompanyXYZ, Inc."
 
   # Short name for file naming and casual references
-  company_short: "Company"               # e.g., "CompanyXYZ"
+  company_short: "John Deere"               # e.g., "CompanyXYZ"
 
   # Brief description of the case topic
-  topic: "Topic Description"             # e.g., "Enterprise AI Transformation"
+  topic: "From Iron to Intelligence: John Deere's Smart Industrial technology bet through a farm downturn and a right-to-repair reckoning"             # e.g., "Enterprise AI Transformation"
 
   # Primary decision-maker the case follows
-  protagonist_name: "Protagonist Name"   # e.g., "Jane Doe"
-  protagonist_title: "Title"             # e.g., "Chief Operating Officer"
+  protagonist_name: "John C. May"   # e.g., "Jane Doe"
+  protagonist_title: "Chairman and Chief Executive Officer"             # e.g., "Chief Operating Officer"
 
   # Case type: "business" or "public_policy"
   case_type: "business"                  # For public policy cases, set to "public_policy"
@@ -43,13 +43,13 @@ case:
 # -----------------------------------------------------------------------------
 course:
   # Course identifier
-  name: "Course Name"                    # e.g., "ITEC-617"
+  name: "ITEC-617 Information and Technology"                    # e.g., "ITEC-617"
 
   # School or program name
-  institution: "Institution"             # e.g., "Kogod School of Business"
+  institution: "Kogod School of Business, American University"             # e.g., "Kogod School of Business"
 
   # When the case will be taught
-  semester: "Semester Year"              # e.g., "Spring 2026"
+  semester: "Fall 2026"              # e.g., "Spring 2026"
 
 # -----------------------------------------------------------------------------
 # DOCUMENT SETTINGS
@@ -65,7 +65,6 @@ documents:
     - additional_sources
     - main_case
     - supplement
-    - teaching_note
 
   # Target word counts, in words. At roughly 250 words per page:
   #   main_case          2,000-3,000  ( 8-12 pp.)   default 2,500 (10 pp.)
@@ -87,10 +86,10 @@ documents:
   # Raise them if your authors have the time and the case genuinely needs the room --
   # /setup-case asks, and you can edit these at any point without redoing anything.
   target_word_counts:
-    main_case: 2500
-    supplement: 1500
-    teaching_note: 1500
-    additional_sources: 3000
+    main_case: 2500          # assignment range 1,500-3,000
+    supplement: 1200         # assignment range 500-1,500
+    teaching_note: 1500      # optional; not produced for this assignment
+    additional_sources: 3500 # assignment range 3,000-5,000
 
   # Classroom session length in minutes (typical: 75-90)
   session_length_minutes: 80
@@ -100,7 +99,7 @@ documents:
 # -----------------------------------------------------------------------------
 repository:
   # Keep private to protect unpublished case content
-  private: true
+  private: true            # make public before submitting
 
   # License for the case materials YOU produce (your choice — separate from
   # the starter kit itself, which is MIT-licensed).

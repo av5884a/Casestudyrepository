@@ -13,9 +13,11 @@ Central registry of all source materials for the case study, with quality tier c
 | Tier | Count | Description |
 |------|-------|-------------|
 | T1 — Primary | 0 | Full-text source in `sources/` folder |
-| T2 — Partial | 0 | Partial text, search-derived, or paywalled |
-| T3 — Referenced | 0 | Cited but not in repo; unverified |
-| **Total** | **0** | |
+| T2 — Partial | 18 | Partial text, search-derived, or paywalled |
+| T3 — Referenced | 1 | Cited but not in repo; unverified |
+| **Total** | **19** | |
+
+> **Honest note on tiers (2026-12-15):** every source was captured through AI web search or an AI fetch tool, which returns extracts rather than full documents. That is why nothing is T1. Verbatim excerpts are marked as such in each file; AI-written summaries are marked "paraphrase only." Before submission, the author should open the live URL for any quote or number the Main Case relies on.
 
 ### Tier Definitions
 
@@ -53,6 +55,8 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Speakers | Independence | Local File | Key Content |
 |---|--------|------|------|----------|--------------|------------|-------------|
+| S18 | John C. May official bio + career background (Deere; MarketScreener) | T2 | 2026 | — (bio) | COMPANY / aggregator | transcripts/S18_Deere_leadership_bio_and_background.md | Chairman & CEO; CEO since Nov 2019; 75,000+ employees; Smart Industrial; UNH / U. Maine MBA |
+| S19 | NBIM *In Good Company* podcast — John May interview | T3 | 2026-09-02 | John May; Nicolai Tangen | INDEPENDENT host (NBIM is an index shareholder) | transcripts/S19_NBIM_podcast_John_May_2026-09-02.md | No transcript captured — publisher summary only (subscriptions, autonomy by 2030, right to repair). No quotes usable. |
 
 ---
 
@@ -60,6 +64,11 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Type | Independence | Local File | Key Data |
 |---|--------|------|------|------|--------------|------------|----------|
+| S01 | Deere Q4 & FY2026 earnings release | T2 | 2026-11-25 | Press release | COMPANY | financial/S01_Deere_Q4_FY2026_earnings_release_2026-11-25.md | FY26 net income $4.86B; revenue $47.7B; PPA Q4 sales −15%; May quotes; FY27 outlook |
+| S02 | Investor Day 2025 — refined LEAP Ambitions (+ Quartr, Digital Commerce 360) | T2 | 2025-12-08 | Investor presentation | COMPANY / INDEPENDENT press | financial/S02_Deere_Investor_Day_LEAP_Ambitions_2025-12-08.md | 1M connected machines; 500M engaged acres → 600M by 2030; 1M monthly digital users; 20% OROS; SaaS |
+| S03 | 2025 Business Impact Report | T2 | 2026 | Annual impact report | COMPANY | financial/S03_Deere_2025_Business_Impact_Report.md | $45.68B; ~500M engaged acres; 147M highly engaged; 409K monthly digital users |
+| S04 | FY2022 Annual Report — original LEAP targets; 2023 proxy | T2 | 2023 | SEC filings | COMPANY | financial/S04_Deere_FY2022_Annual_Report_original_LEAP_targets.md | 2026 targets: 500M engaged acres, 50% highly engaged, autonomous battery-electric tractor |
+| S05 | Q1 FY2026 Form 10-Q — R&D line | T2 | 2026-02 | SEC filing | COMPANY | financial/S05_Deere_Q1_FY2026_10-Q_R&D.md | R&D $554M vs $526M (column reading to confirm) |
 
 ---
 
@@ -67,6 +76,16 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Publication | Author | Independence | Key Content |
 |---|--------|------|------|-------------|--------|--------------|-------------|
+| S06 | FTC settlement press release + case page | T2 | 2026-07-08 | FTC.gov | FTC | INTERESTED (plaintiff) | Terms of 10-year order; Guarnera quote |
+| S07 | AP coverage of FTC settlement (+ DTN, Farm Policy News) | T2 | 2026-07-08 | AP / CBS / ABC | Sarah Raza | INDEPENDENT | Second settlement of 2026; Deere called suit baseless; NFU reaction |
+| S08 | $99M class-action settlement | T2 | 2026-04-06 | Reuters; AP | Staff | INDEPENDENT | $99M fund; 10-year digital tool access; no finding of wrongdoing |
+| S09 | Deanna Kovar interview | T2 | 2026-03-10 | DTN/Progressive Farmer | Dan Miller | INDEPENDENT (Deere exec subject) | **EDITED** — "edited for clarity and context"; $1.2B tariffs; 3 yrs double-digit decline; Precision Essentials |
+| S10 | May statements in FY26 quarterly releases | T2 | 2026-02 / 05 / 08 | DTN; Bloomberg | Hirtzer et al. | INDEPENDENT reporting COMPANY statements | "2026 represents the bottom of the current cycle"; R&D through the cycle; 275 recalled workers |
+| S11 | CES 2025 second-gen autonomy | T2 | 2025-01-06 | DTN; Deere; Farms.com | Dan Miller | INDEPENDENT / COMPANY | Hindman: "No one is in the machines"; labor shortage; retrofit kits |
+| S12 | See & Spray 2024 and 2025 results | T2 | 2024-09-18; 2025-11-04 | Deere; Farms.com; CropLife | Deere | COMPANY | 59% (2024, 1M acres); ~50% (2025, 5M acres); pay-per-acre guarantee $1/$5 |
+| S13 | JD generative AI assistant | T2 | 2026-09 | InformationWeek | Staff | INDEPENDENT | Farmer Kelly Garrett quote; Hindman on AI |
+| S14 | Matt Percy interview | T2 | 2026-12-01 | AgNavigator | Ryan Daily | INDEPENDENT (Deere exec subject) | Precision upgrades; CES 2026 automation; ex-Microsoft |
+| S15 | Kovar on the downturn | T2 | date TBC | Drovers | — | INDEPENDENT (Deere exec subject) | "it's tough out there"; lowering barriers to tech |
 
 ---
 
@@ -74,6 +93,8 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Publisher | Independence | Local File | Key Data |
 |---|--------|------|------|-----------|--------------|------------|----------|
+| S16 | McKinsey Global Farmer Insights 2024 & 2026 | T2 | 2024-10; 2026-09 | McKinsey | INTERESTED (consultancy's own survey) | reports/S16_McKinsey_Global_Farmer_Insights_2024_2026.md | 5,500 farmers; more selective spending; 24% global digital agronomy; US 74% use ≥1 tech (2024) |
+| S17 | Ag equipment market size | T2 | 2026 | Grand View; MarketsandMarkets | INTERESTED (report vendors) | reports/S17_Ag_equipment_market_size_estimates.md | $133B–$184B (2026) depending on scope; major OEMs; CNH/AGCO strategies |
 
 ---
 
