@@ -106,3 +106,7 @@ I checked these quotations myself on the live pages (Ctrl+F), confirming exact w
 3. NPR, "after years of pressure from farmers and right-to-repair advocates" (Jan. 10, 2023; S27): correct. Full sentence on the page: "The deal comes after years of pressure from farmers and right-to-repair advocates urging John Deere to make it easier to identify and repair problems with its popular yellow and green tractors and farm equipment."
 4. National Agricultural Law Center, "will be offered through a license or subscription model, though the exact structure is still unclear" (Apr. 23, 2026; S29): correct.
 5. Deanna Kovar to Drovers, "lowering the barrier to entry to amazing technologies…" (Feb. 13, 2026; S15): correct.
+6. John May, "This wasn't simply a matter of repositioning or tweaking a business model" (Investor Day transcript, Dec. 8, 2025; S32): correct.
+7. Kelly Garrett, InformationWeek (S13): the page reads: "Our planting window should have been narrower, but we just didn't know," he said. "And so, to somebody that's not using the data, not using the technology — you don't know what you don't know. The ROI comes from using that technology." The case's ellipsis replaces only `," he said. "And so,` — the two parts are one continuous answer by the same speaker, so this is an omission marked by an ellipsis, not a splice of separate answers. Additional Sources already discloses what the ellipsis replaces.
+
+Result: 7 of 7 quotations matched the live pages.
