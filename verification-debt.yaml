@@ -17,8 +17,8 @@ last_updated: "2026-12-15"
 items:
   - claim: "Deere agreed to acquire Blue River Technology in 2017 (price reported as $305M in S23, not used in Main Case)"
     document: "Main Case §3; Additional Sources timeline"
-    source_needed: "Deere 2017 press release or SEC filing"
-    status: unverified
+    source_needed: "Resolved: FY2017 Form 10-K Note 4 (S24). Acquired Sept 2017, ~$284M net of cash + $21M escrow. Main Case now cites S24, not S23."
+    status: verified
     date_added: "2026-12-15"
   - claim: "May joined Deere in 1997 after working as a management consultant at KPMG Peat Marwick"
     document: "Main Case §2"
