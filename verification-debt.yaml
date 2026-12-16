@@ -47,6 +47,6 @@ items:
     date_added: "2026-12-15"
   - claim: "FY2027 outlook midpoint ~$4.88B roughly flat with FY2026 $4.86B (derived arithmetic)"
     document: "Main Case §1"
-    source_needed: "Derived from S01; author to confirm arithmetic"
-    status: unverified
+    source_needed: "Derived from S01; arithmetic confirmed by author 2026-12-15"
+    status: verified
     date_added: "2026-12-15"
