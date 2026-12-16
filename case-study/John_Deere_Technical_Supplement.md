@@ -107,4 +107,4 @@ The proposed FTC order defines repair resources to include Deere's Operations Ce
 
 ---
 
-*AI methodology note: This supplement was drafted by Claude (Anthropic) from the source files in the repository's `sources/` folder. Derived figures are labeled and show their arithmetic. The author is responsible for confirming key figures and definitions against the original documents. See `ai-usage-log.md`.*
+*AI-assisted, for classroom use only (Starter Kit v4.5.0). Drafted by Claude (Anthropic) from the sources in Additional Sources; derived figures are labeled and show their arithmetic. Reviewed by the author and checked by independent AI verification passes (see `verification/`). Not the views of Deere & Company.*

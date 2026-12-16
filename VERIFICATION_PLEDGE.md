@@ -2,11 +2,11 @@
 
 *Attach this signed checklist when sharing a case study built with this kit. It tells a colleague, department chair, or editor what checking was actually done and who is accountable for it — so they can weigh it themselves rather than take a tool's word for it.*
 
-**Case**: ______________________________________
-**Author(s)**: ______________________________________
-**Date of last clean `/verify-all` run**: ______________
-**That run was against a frozen package** (no edits during the check): ☐ yes
-**Corrections since that run were re-verified by someone who did not make them**: ☐ yes ☐ none made
+**Case**: From Iron to Intelligence: John Deere's Smart Industrial Bet (Deere & Company; protagonist John C. May)
+**Author(s)**: Anastasia Vepkhvadze (ITEC-617, Kogod School of Business, Fall 2026), with AI assistance from Claude (Anthropic)
+**Date of last clean `/verify-all` run**: 2026-12-15. Independent verification (round 1) found 4 critical, 9 major and 25 minor issues, all addressed; round 2 confirmed the fixes and found 7 new minor issues, fixed; round 3 confirmed those, and one remaining clause was removed by author decision. Reports in `verification/`.
+**That run was against a frozen package** (no edits during the check): ☑ yes (each verifier recorded word counts and commit at start and end; no document changed during any run)
+**Corrections since that run were re-verified by someone who did not make them**: ☑ yes (rounds 2 and 3, by agents that did not make the fixes; same AI model family as the author session) ☐ none made
 **Template version**: 4.5.0
 
 ## The pledge
@@ -65,11 +65,14 @@ the result.
 
 | Item | Status | Reason it remains open |
 |------|--------|------------------------|
-|      |        |                        |
+| Deere's 10% services-revenue goal "postponed" (S22) | Flagged; labeled "unconfirmed" in the Main Case | Only source is a truncated, unattributed analyst summary; kept by author decision |
+| Outcome of Deere's 2026 fully autonomous battery-electric tractor target | Flagged; noted in Additional Sources gaps | No captured source reports whether it was met |
+| All sources are Tier 2 extracts | Disclosed | Captured through AI tools; key quotes and dates checked on live pages by the author |
+| Verifiers were the same AI model family as the author session | Disclosed | No human independent reviewer was available |
 
 ## Attachments
 
-- [ ] Latest `/verify-all` quality report (`verify-all-YYYY-MM-DD.log`)
-- [ ] Source Registry (`sources/Source_Registry.md`)
+- [x] Verification reports: `verification/Independent_Verification_2026-12-15.md`, `verification/Re-Verification_2026-12-15.md`, `verification/Re-Verification_round3_2026-12-15.md`
+- [x] Source Registry (`sources/Source_Registry.md`)
 
 **Signature**: ______________________________________

@@ -126,4 +126,4 @@ May's statements left no doubt that he saw technology as Deere's future. They le
 
 ---
 
-*AI methodology note: This document was drafted by Claude (Anthropic) from the source files in the repository's `sources/` folder and the Additional Sources document. Quotations and figures are drawn from those sources and labeled by source ID. The author chose the company, the protagonist and the opening scene, reviewed the draft, and is responsible for confirming key quotations against the original publications. Items not yet confirmed are listed in `verification-debt.yaml`. See `ai-usage-log.md`.*
+*AI-assisted case study for classroom use only (Starter Kit v4.5.0). Claude (Anthropic) drafted this document from the dated public sources listed in Additional Sources. The author chose the company and protagonist, reviewed every section, and decided all corrections. Three independent AI verification passes and the author's own seven-quotation check are recorded in `verification/`. One claim remains unconfirmed and is labeled as such. The case does not represent the views of Deere & Company or anyone named.*

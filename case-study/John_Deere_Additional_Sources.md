@@ -307,4 +307,4 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 
 ---
 
-*AI methodology note: Sources were located and excerpted by Claude (Anthropic) using web search and web fetch tools on December 15, 2026. The AI drafted this document from the source files in `sources/`. The author selected the company, chose which themes matter, and is responsible for confirming quotations against the original publications. See `ai-usage-log.md`.*
+*AI methodology note (classroom use only; Starter Kit v4.5.0): Claude (Anthropic) located and excerpted sources with web search and fetch tools on December 15, 2026; all are extracts (Tier 2), not full documents. The author chose the company and themes, found S25, S31, S32 and S33, checked key dates and seven quotations on live pages, and decided every correction after three independent AI verification passes (see `verification/`). Limits: public materials only; no interviews with Deere staff; AI tools may reflect biases in their training. See `ai-usage-log.md`.*
