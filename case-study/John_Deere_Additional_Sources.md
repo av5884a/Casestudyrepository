@@ -11,7 +11,7 @@ Prepared by Anastasia Vepkhvadze with AI assistance (see methodology note)
 
 ### How to read this document
 
-This is the evidence file for the case. Every quotation and figure in the Main Case and the Technical Supplement should trace back to an entry here, and every entry here traces to a numbered source file in the repository's `sources/` folder (S01–S26).
+This is the evidence file for the case. Every quotation and figure in the Main Case and the Technical Supplement should trace back to an entry here, and every entry here traces to a numbered source file in the repository's `sources/` folder (S01–S30).
 
 Three labels appear throughout:
 
@@ -55,7 +55,10 @@ Three labels appear throughout:
 | S11 | DTN, Deere and Farms.com on second-generation autonomy at CES 2025 | 2025-01-06/07 | dtnpf.com/…/2025/01/07/deere-reveals-newest-autonomous-ces | CTO Jahmy Hindman on full autonomy and labor shortages |
 | S13 | InformationWeek on the JD generative AI assistant | 2026-09 | informationweek.com/data-management/john-deere-harvests-data-insights-with-new-ai-technology | A farmer's view of data value; Hindman on AI |
 | S14 | AgNavigator interview with Matt Percy, VP of technology commercialization | 2026-12-01 | agnavigator.com/Article/2026/12/01/… | 2026 innovation recap; precision upgrades for older machines |
-| S15 | Drovers: "In the Eye of the Cycle" (Kovar) | date to confirm | drovers.com/news/industry/exclusive-eye-cycle-john-deere-charts-path-through-ags-slump | Kovar on the downturn and lowering technology's cost |
+| S15 | Drovers: "Exclusive: In the Eye of the Cycle, John Deere Charts a Path Through Ag's Slump" (Kovar), by Tyne Morgan | 2026-02-13 | drovers.com/news/industry/exclusive-eye-cycle-john-deere-charts-path-through-ags-slump | Kovar on the downturn and lowering technology's cost |
+| S27 | NPR on the Deere–Farm Bureau repair memorandum | 2023-01-10 | npr.org/2023/01/10/1147934682 | Years of pressure before the lawsuits |
+| S28 | iFixit on the memorandum (**advocate**) | 2023-01 | ifixit.com/News/70877 | Repair software held by dealers |
+| S29 | National Agricultural Law Center on the class-action settlement | 2026 | nationalaglawcenter.org/john-deere-agrees-to-settle-antitrust-lawsuit | Service ADVISOR; repair tools sold by license or subscription |
 | S23 | YesPress profile of John May (**outlet unknown**) | 2026-08-20 | yespress.io/john-may | May's background; Blue River acquisition (to be confirmed) |
 
 ### 1.4 Industry and analyst sources
@@ -66,6 +69,7 @@ Three labels appear throughout:
 | S17 | Grand View Research; MarketsandMarkets market-size pages | 2026 | grandviewresearch.com/industry-analysis/agriculture-equipment-market | Market size range; competitor strategies (interested: report vendors) |
 | S20 | S&P Global Market Intelligence (Visible Alpha consensus) | 2026-03 | spglobal.com/market-intelligence/en/news-insights/research/2026/03/deere-looks-to-construction-and-compact-equipment-for-2026-rebound | Consensus view of Deere's largest division |
 | S21 | Morningstar equity research | 2025 | morningstar.com/stocks/deere-earnings-north-american-ag-still-weak-company-holding-steady-prepped-2026 | "Wide-moat" view; North American large ag weakness |
+| S30 | Zacks Investment Research via Nasdaq | 2026-07 | nasdaq.com/articles/will-deere-benefit-settling-its-ftc-right-repair-dispute | Deere keeps investing in repair tools and services |
 | S22 | Investing.com analyst SWOT summary (**unattributed**) | 2025–26 | uk.investing.com/news/-4690949 | Report that the 10% services-revenue goal was postponed; valuation |
 
 ### 1.5 Executive interview (not usable for quotation)
@@ -74,7 +78,7 @@ Three labels appear throughout:
 |---|---|---|---|---|
 | S19 | NBIM *In Good Company* podcast: Nicolai Tangen interviews John May | 2026-09-02 | nbim.no/en/news-and-insights/podcast/2026/john-deere-ceo-farmings-future-autonomous-tractors-and-ai-in-the-field | Audio and video only; no transcript captured. Listed for completeness. **No quotation from this episode appears anywhere in the case.** |
 
-**Voice count.** Of the 26 sources, 9 are Deere itself (S01–S05, S12, S18, S24, S26). Another 5 are independent outlets reporting on Deere executives (S09, S10, S11, S14, S15), and their quotations are Deere's voice. Opposing or outside voices come from the FTC and state attorneys general (S06), wire services and farm groups (S07, S08), a farmer (S13), a governance trade publication (S25), and analysts and consultancies (S16, S17, S20–S22). The case has to work to give these outside voices real weight, because Deere's own voice dominates the technology results.
+**Voice count.** Of the 30 sources, 9 are Deere itself (S01–S05, S12, S18, S24, S26). Another 5 are independent outlets reporting on Deere executives (S09, S10, S11, S14, S15), and their quotations are Deere's voice. Opposing or outside voices come from the FTC and state attorneys general (S06), wire services and farm groups (S07, S08), a farmer (S13), a governance trade publication (S25), a right-to-repair advocate (S28), a legal research center (S29), NPR (S27), and analysts and consultancies (S16, S17, S20–S22, S30). The case has to work to give these outside voices real weight, because Deere's own voice dominates the technology results.
 
 ---
 
@@ -111,7 +115,7 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 > — **John C. May**, third-quarter statement, as reported by Bloomberg, August 2026 (S10, verbatim, company statement)
 
 > "We recognize the ag economy is in a tough spot at the moment, and we're working hard to make sure we can help farmers become more productive and more profitable through using our equipment and technology solutions, but it's tough out there."
-> — **Deanna Kovar**, President, Worldwide Agriculture & Turf Division, to Drovers (S15, verbatim, company executive; date to confirm)
+> — **Deanna Kovar**, President, Worldwide Agriculture & Turf Division, to Drovers, Feb. 13, 2026 (S15, verbatim, company executive)
 
 > "John Deere has seen three years in a row in the production and precision ag segments double-digit down sales."
 > — **Deanna Kovar**, DTN/Progressive Farmer, Mar. 10, 2026 (S09, **edited interview**)
@@ -134,7 +138,7 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 > — **Jahmy Hindman**, SVP and Chief Technology Officer, Investor Day, as reported by Digital Commerce 360, Dec. 11, 2025 (S02, verbatim; the ellipsis joins two consecutive sentences the article quotes together)
 
 > "We're lowering the barrier to entry to amazing technologies like ExactShot fertilizer systems, See & Spray sprayer systems and a combine automation system so that more farmers can afford to get into the technology."
-> — **Deanna Kovar**, to Drovers (S15, verbatim, company executive)
+> — **Deanna Kovar**, to Drovers, Feb. 13, 2026 (S15, verbatim, company executive)
 
 > "A farmer today can get the core of our tech stack, a (G5 or G5 Plus) display, a (StarFire 7500) receiver and (JDLink M or R Modem) bundled together at a much lower cost than they would have in the past. This is our Precision Essentials kit."
 > — **Deanna Kovar**, DTN/Progressive Farmer, Mar. 10, 2026 (S09, **edited interview**)
@@ -175,6 +179,21 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 
 > "Farmers Union championed this win from the beginning, and we are happy to see the settlement provide farmers with what they should have had all along: the right to repair their own equipment."
 > — **National Farmers Union**, via American Ag Network, as reported by Farm Policy News, July 2026 (S07, verbatim)
+
+> "The deal comes after years of pressure from farmers and right-to-repair advocates urging John Deere to make it easier to identify and repair problems with its popular yellow and green tractors and farm equipment."
+> — NPR, Jan. 10, 2023, on Deere's memorandum of understanding with the American Farm Bureau Federation (S27, verbatim, independent)
+
+> "Increasingly, repairing Deere equipment requires access to diagnostic software and repair 'payloads' (the rest of the world calls this firmware) that only dealers have."
+> — iFixit, January 2023 (S28, verbatim, interested: right-to-repair advocate and parts seller)
+
+> "Modern Deere equipment relies heavily on software and onboard computers. The ADVISOR is necessary to interface with those systems and diagnose malfunctions to begin the repair process."
+> — National Agricultural Law Center, 2026 (S29, verbatim, independent)
+
+> "These resources will be offered through a license or subscription model, though the exact structure is still unclear."
+> — National Agricultural Law Center, on the class-action settlement, 2026 (S29, verbatim, independent)
+
+> "Deere plans to keep investing in tools, technology and services to expand customer repair options."
+> — Zacks Investment Research via Nasdaq, July 2026 (S30, verbatim, independent)
 
 ### Theme F: Outside views on the strategy
 
@@ -243,6 +262,7 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 | 2020 | Deere launches its Smart Industrial strategy | S02 |
 | 2021 | See & Spray launched | S12 |
 | Jan 2022 | Deere reveals an autonomous 8R tractor at CES | S11 |
+| Jan 8, 2023 | Deere and the American Farm Bureau Federation sign a right-to-repair memorandum of understanding | S27 |
 | 2022 | Farmers file a class-action right-to-repair lawsuit | S08 |
 | Fiscal 2022 | Deere publishes LEAP Ambitions targets for 2026 and 2030 | S04 |
 | Jan 5, 2023 | May gives a keynote at CES | S23 |

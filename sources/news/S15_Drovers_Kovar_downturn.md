@@ -3,7 +3,9 @@
 | Field | Value |
 |---|---|
 | Publisher / outlet | Drovers |
-| Date published | 2025–2026 (exact date not captured — confirm) |
+| Date published | 2026-02-13, 02:36 PM (confirmed by the author on the live page, 2026-12-15) |
+| Author | Tyne Morgan |
+| Editing note | None on the page; the author confirmed the article does not say it was edited |
 | URL | https://www.drovers.com/news/industry/exclusive-eye-cycle-john-deere-charts-path-through-ags-slump |
 | Accessed | 2026-12-15 |
 | Tier | T2 (partial) |
