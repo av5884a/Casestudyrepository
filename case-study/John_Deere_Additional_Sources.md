@@ -57,7 +57,7 @@ Three labels appear throughout:
 | S14 | AgNavigator interview with Matt Percy, VP of technology commercialization | 2026-12-01 | agnavigator.com/Article/2026/12/01/… | 2026 innovation recap; precision upgrades for older machines |
 | S15 | Drovers: "Exclusive: In the Eye of the Cycle, John Deere Charts a Path Through Ag's Slump" (Kovar), by Tyne Morgan | 2026-02-13 | drovers.com/news/industry/exclusive-eye-cycle-john-deere-charts-path-through-ags-slump | Kovar on the downturn and lowering technology's cost |
 | S27 | NPR on the Deere–Farm Bureau repair memorandum | 2023-01-10 | npr.org/2023/01/10/1147934682 | Years of pressure before the lawsuits |
-| S28 | iFixit on the memorandum (**advocate**) | 2023-01 | ifixit.com/News/70877 | Repair software held by dealers |
+| S28 | iFixit on the memorandum (**advocate**) | 2023-01-10 | ifixit.com/News/70877 | Repair software held by dealers |
 | S29 | National Agricultural Law Center on the class-action settlement | 2026 | nationalaglawcenter.org/john-deere-agrees-to-settle-antitrust-lawsuit | Service ADVISOR; repair tools sold by license or subscription |
 | S23 | YesPress profile of John May (**outlet unknown**) | 2026-08-20 | yespress.io/john-may | May's background; Blue River acquisition (to be confirmed) |
 
@@ -184,7 +184,7 @@ Each quotation shows the speaker, the source ID, and whether it is verbatim or e
 > — NPR, Jan. 10, 2023, on Deere's memorandum of understanding with the American Farm Bureau Federation (S27, verbatim, independent)
 
 > "Increasingly, repairing Deere equipment requires access to diagnostic software and repair 'payloads' (the rest of the world calls this firmware) that only dealers have."
-> — iFixit, January 2023 (S28, verbatim, interested: right-to-repair advocate and parts seller)
+> — iFixit, Jan. 10, 2023 (S28, verbatim, interested: right-to-repair advocate and parts seller)
 
 > "Modern Deere equipment relies heavily on software and onboard computers. The ADVISOR is necessary to interface with those systems and diagnose malfunctions to begin the repair process."
 > — National Agricultural Law Center, 2026 (S29, verbatim, independent)

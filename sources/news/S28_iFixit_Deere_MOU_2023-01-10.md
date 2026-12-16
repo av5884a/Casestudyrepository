@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Publisher | iFixit (repair-parts retailer and right-to-repair advocate) |
-| Date | January 2023 (exact day to confirm) |
+| Date | 2023-01-10 (confirmed by the author on the live page, 2026-12-15) |
 | URL | https://www.ifixit.com/News/70877/deere-promised-farmers-the-right-to-repair-can-we-trust-them |
 | Accessed | 2026-12-15 |
 | Tier | T2 (search extract) |
