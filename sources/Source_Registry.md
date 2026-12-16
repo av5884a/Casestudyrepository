@@ -13,9 +13,9 @@ Central registry of all source materials for the case study, with quality tier c
 | Tier | Count | Description |
 |------|-------|-------------|
 | T1 — Primary | 0 | Full-text source in `sources/` folder |
-| T2 — Partial | 29 | Partial text, search-derived, or paywalled |
+| T2 — Partial | 30 | Partial text, search-derived, or paywalled |
 | T3 — Referenced | 1 | Cited but not in repo; unverified |
-| **Total** | **30** | |
+| **Total** | **31** | |
 
 > **Honest note on tiers (2026-12-15):** every source was captured through AI web search or an AI fetch tool, which returns extracts rather than full documents. That is why nothing is T1. Verbatim excerpts are marked as such in each file; AI-written summaries are marked "paraphrase only." Before submission, the author should open the live URL for any quote or number the Main Case relies on.
 
@@ -55,6 +55,7 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 | # | Source | Tier | Date | Speakers | Independence | Local File | Key Content |
 |---|--------|------|------|----------|--------------|------------|-------------|
+| S31 | Business Roundtable member bio: John C. May | T2 | undated | Association website | INTERESTED (likely company-supplied) | transcripts/S31_Business_Roundtable_John_May_bio.md | CIO; president, Agricultural Solutions; president, Worldwide Ag & Turf; COO 2019; CEO Nov 2019; chairman May 2020 |
 | S25 | Directors & Boards roster entry: John C. May | T2 | 2022 | Trade publication | INDEPENDENT (bio likely company-supplied) | transcripts/S25_Directors_and_Boards_John_May_roster.md | Joined Deere 1997 after five years at KPMG Peat Marwick; CEO 2019, chairman mid-2020 |
 | S18 | John C. May official bio + career background (Deere; MarketScreener) | T2 | 2026 | — (bio) | COMPANY / aggregator | transcripts/S18_Deere_leadership_bio_and_background.md | Chairman & CEO; CEO since Nov 2019; 75,000+ employees; Smart Industrial; UNH / U. Maine MBA |
 | S19 | NBIM *In Good Company* podcast — John May interview | T3 | 2026-09-02 | John May; Nicolai Tangen | INDEPENDENT host (NBIM is an index shareholder) | transcripts/S19_NBIM_podcast_John_May_2026-09-02.md | No transcript captured — publisher summary only (subscriptions, autonomy by 2030, right to repair). No quotes usable. |

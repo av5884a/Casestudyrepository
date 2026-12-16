@@ -25,9 +25,9 @@ For May, the year raised a question that the earnings release did not answer dir
 
 John C. May has been CEO of Deere & Company since November 2019 and also serves as chairman. He leads a company of more than 75,000 employees that sells agricultural, turf, construction and forestry equipment, along with financing through John Deere Financial (S18).
 
-May is a Deere lifer. He joined the company in 1997 "after five years as a management consultant at KPMG Peat Marwick," according to Directors & Boards (S25). His earlier roles at Deere included vice president of the global platform at John Deere Dubuque Works and managing director of John Deere (Tianjin) in China (S18). He holds a bachelor's degree from the University of New Hampshire and an MBA from the University of Maine, and he sits on the board of Ford Motor Company (S18).
+May joined Deere in 1997 "after five years as a management consultant at KPMG Peat Marwick," according to Directors & Boards (S25). Before becoming CEO, he served as Deere's chief information officer, president of agricultural solutions, president of the worldwide agriculture and turf division, and managing director of its China operations (S31). He holds a bachelor's degree from the University of New Hampshire and an MBA from the University of Maine, and he sits on the board of Ford Motor Company (S18).
 
-His background matters to the decision. May is not an outside technologist brought in to digitize a manufacturer. He is an insider who built much of the strategy he now has to defend, through a downturn, to farmers, dealers, investors and regulators.
+His background matters to the decision. May is not an outsider brought in to digitize a manufacturer. He is a former chief information officer who launched Smart Industrial in 2020, his first full year as CEO, and now has to defend it through a downturn.
 
 ---
 
