@@ -75,4 +75,4 @@ the result.
 - [x] Verification reports: `verification/Independent_Verification_2026-12-15.md`, `verification/Re-Verification_2026-12-15.md`, `verification/Re-Verification_round3_2026-12-15.md`
 - [x] Source Registry (`sources/Source_Registry.md`)
 
-**Signature**: ______________________________________
+**Signature**: Anastasia Vepkhvadze, December 16, 2026
