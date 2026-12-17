@@ -1,6 +1,6 @@
 # Case Study Summary Report
 
-**Anastasia Vepkhvadze** · ITEC-617 Information and Technology · December 15, 2026
+**Anastasia Vepkhvadze** · ITEC-617 Information and Technology · December 16, 2026
 **Company:** Deere & Company · **DT initiative:** Smart Industrial: connected machines, precision technology and software ("From Iron to Intelligence")
 **Repository:** https://github.com/av5884a/Casestudyrepository
 
@@ -33,9 +33,9 @@ I checked the last one on DTN myself. After the fixes, a second fresh agent foun
 
 ## 3. Reflection & Learning
 
-**About AI.** The most dangerous errors were the ones that read perfectly. The AI once wrote that Deere's 2027 outlook "sits below" 2026, when the midpoint was actually higher. One wrong date in a source note quietly produced a whole false narrative. The AI's memory was sometimes right: May really was CIO. But until I found a source, it was a guess. Fixing errors created new ones, so "all fixed" is a claim, not a result. Search tools also return summaries, not full text, which is why I checked quotes on the live pages myself. The AI was strongest at volume and structure: finding 38 sources, tracing quotes with scripts, keeping word counts, and logging every change.
+**About AI.** One key lesson from working with AI was that the most dangerous errors were the ones that read perfectly. For example, the AI once wrote that Deere's 2027 outlook "sits below" 2026, when the midpoint was actually higher. In another case, one wrong date in a source note quietly produced a whole false narrative. The AI's memory was sometimes right (May really was CIO), but until I found a source, it was still just a guess. Fixing errors also created new ones, so "all fixed" became a claim to verify, not a result. The search tools, furthermore, return summaries rather than full text, which is why I checked quotes on the live pages myself. On the other hand, the AI was clearly strongest at volume and structure: it found 38 sources, traced quotes with scripts, kept word counts, and logged every change.
 
-**About Deere's DT.** A digital transformation is judged across a business cycle, not in one good year. The technology works by Deere's measures: See & Spray cut herbicide use by about half across 5 million acres. But the hard part is depth of use, getting farmers from uploading data to paying for decisions. Right to repair showed me that a software business model depends on who controls the software. The settlements may turn repair tools into another subscription product rather than a loss.
+**About Deere's DT.** One key takeaway is that a digital transformation has to be judged across a full business cycle, not in one good year. By Deere's own measures, the technology works. Specifically, See & Spray cut herbicide use by about half across 5 million acres. The harder part is depth of use: getting farmers to move from uploading data to actually paying for decisions. Right to repair also showed me that a software business model depends on who controls the software. Looking at it more broadly, the settlements may not be a loss for Deere at all. They could turn repair tools into another subscription product.
 
 ## 4. AI Tool Usage & Process
 

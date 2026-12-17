@@ -130,3 +130,4 @@ Result: 7 of 7 quotations matched the live pages.
 ## Two-page summary report
 
 - **Claude drafted the two-page report** (`report/Summary_Report.md` → `report/Vepkhvadze_Anastasia_CaseStudy_SummaryReport.pdf`) from this log, the verification reports and the case documents, following the assignment's four sections. The examples in it are from my own review (segment results, "settled" vs. proposed, the S&P and Bloomberg dates, OROA, removing AI general knowledge) and from the independent checks. I am responsible for revising the reflection into my own words before submitting.
+- **Reflection rewritten by me.** I rewrote Section 3 (Reflection & Learning) of the summary report in my own words; Claude inserted it unchanged, updated the date to December 16, 2026, and rebuilt the PDF (still two pages).
